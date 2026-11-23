@@ -17,7 +17,8 @@
   "scripts":
   {
     "build": "",
-    "start": "node api/listener.js"
+    "start": "node api/listener.js",
+    "commands": "node api/commands.js"
   },
   "dependencies": {
     "discord-interactions": "^4.4.0",
