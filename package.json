@@ -1,0 +1,27 @@
+{
+  "name": "newhome-studios-bot",
+  "version": "1.0.0",
+  "description": "The official Newhome Studios bot!",
+  "homepage": "https://github.com/Kbushra/Newhome-Studios-Bot#readme",
+  "bugs": {
+    "url": "https://github.com/Kbushra/Newhome-Studios-Bot/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kbushra/Newhome-Studios-Bot.git"
+  },
+  "license": "ISC",
+  "author": "Newhome Studios",
+  "type": "module",
+  "main": "app.js",
+  "scripts":
+  {
+    "build": "",
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "discord-interactions": "^4.4.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
