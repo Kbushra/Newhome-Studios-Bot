@@ -14,13 +14,13 @@
   "author": "Newhome Studios",
   "type": "module",
   "main": "app/app.js",
-  "scripts":
-  {
+  "scripts": {
     "build": "",
     "start": "node api/listener.js",
     "commands": "node api/commands.js"
   },
   "dependencies": {
+    "discord-api-types": "^0.38.60",
     "discord-interactions": "^4.4.0",
     "dotenv": "^18.0.10",
     "express": "^5.3.0"

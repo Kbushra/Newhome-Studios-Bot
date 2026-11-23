@@ -4,9 +4,18 @@ import
     InteractionResponseType,
     verifyKeyMiddleware
 } from "discord-interactions";
+
+import
+{
+    MessageFlags,
+    ComponentType
+} from "discord-api-types/v10";
+
 import express from  "express";
 import { configDotenv } from "dotenv";
 configDotenv();
+
+import PROJECTS from "./projects.js";
 
 const app = express();
 
@@ -19,16 +28,30 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
     if (type == InteractionType.APPLICATION_COMMAND)
     {
         const command = data.name;
-        if (command == "test")
+        if (command == "info")
         {
             res.send
             ({
                 type: InteractionResponseType.CHANNEL_MESSAGE_WITH_SOURCE,
-                data: { content: "Hello world!" }
+                data:
+                {
+                    flags: MessageFlags.IsComponentsV2,
+                    components:
+                    [{
+                        type: ComponentType.Container,
+                        accent_color: 0xFFFFFF,
+                        components:
+                        [{
+                            type: ComponentType.TextDisplay,
+                            content: "Hi, it's me, the Newhome Studios guy."
+                        }]
+                    }]
+                }
             });
         }
-        else if (command == "test2")
+        else if (command == "project")
         {
+            const project_name = data.options[0].value;
             res.send
             ({
                 type: InteractionResponseType.CHANNEL_MESSAGE_WITH_SOURCE,
@@ -40,7 +63,7 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
             res.send
             ({
                 type: InteractionResponseType.CHANNEL_MESSAGE_WITH_SOURCE,
-                data: { content: "uhhh" }
+                data: { content: "That command is not implemented yet!\n~# help me" }
             });
         }
         return;
