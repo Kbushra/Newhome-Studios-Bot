@@ -13,11 +13,11 @@
   "license": "ISC",
   "author": "Newhome Studios",
   "type": "module",
-  "main": "app.js",
+  "main": "app/app.js",
   "scripts":
   {
     "build": "",
-    "start": "node app.js"
+    "start": "node app/app.js"
   },
   "dependencies": {
     "discord-interactions": "^4.4.0",
