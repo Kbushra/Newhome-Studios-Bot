@@ -28,7 +28,7 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
         const command = data.name;
         switch (command)
         {
-            case "info": res.send(info_action(data)); return;
+            case "info": console.log(info_action(data)); res.send(info_action(data)); return;
             case "project": res.send(project_action(data)); return;
             case "jam": res.send(jam_action(data)); return;
             case "open-hires": res.send(open_hires_action(data)); return;
