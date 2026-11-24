@@ -5,7 +5,7 @@ import
     InteractionResponseType
 } from "discord-api-types/v10";
 
-export function template_action(data)
+export function template_action(body)
 {
     return {
         type: InteractionResponseType.ChannelMessageWithSource,

@@ -20,20 +20,19 @@ const app = express();
 
 app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (req, res) =>
 {
-    const { type, data } = req.body;
-    if (type == InteractionType.PING)
+    if (req.body.type == InteractionType.PING)
         { res.send({ type: InteractionResponseType.PONG }); return; }
 
-    if (type == InteractionType.APPLICATION_COMMAND)
+    if (req.body.type == InteractionType.APPLICATION_COMMAND)
     {
         const command = data.name;
         switch (command)
         {
-            case "info": res.send(info_action(data)); return;
-            case "project": res.send(project_action(data)); return;
-            case "jam": res.send(jam_action(data)); return;
-            case "open-hires": res.send(open_hires_action(data)); return;
-            case "open-roles": res.send(open_roles_action(data)); return;
+            case "info": res.send(info_action(req.body)); return;
+            case "project": res.send(project_action(req.body)); return;
+            case "jam": res.send(jam_action(req.body)); return;
+            case "open-hires": res.send(open_hires_action(req.body)); return;
+            case "open-roles": res.send(open_roles_action(req.body)); return;
         }
 
         res.send

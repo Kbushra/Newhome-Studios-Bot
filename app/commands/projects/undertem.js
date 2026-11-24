@@ -6,32 +6,32 @@ import
 } from "discord-api-types/v10";
 import trim_lines_start from "../../trim-line-start.js";
 
-const image_url = "https://newhome-studios-bot.vercel.app/assets/images/undertem";
-const ruins_media =
+export default function undertem(body)
 {
-    media:
+    const image_url = "https://newhome-studios-bot.vercel.app/assets/images/undertem";
+    const ruins_media =
     {
-        url: `${image_url}/ruins.png`,
-        width: 1280,
-        height: 720,
-        content_type: "image/png"
-    },
-    description: "Ruins promo art"
-};
-const funddertem_media =
-{
-    media:
+        media:
+        {
+            url: `${image_url}/ruins.png`,
+            width: 1280,
+            height: 720,
+            content_type: "image/png"
+        },
+        description: "Ruins promo art"
+    };
+    const funddertem_media =
     {
-        url: `${image_url}/funddertem.png`,
-        width: 1240,
-        height: 1240,
-        content_type: "image/png",
-    },
-    description: "Funddertem promo art"
-};
+        media:
+        {
+            url: `${image_url}/funddertem.png`,
+            width: 1240,
+            height: 1240,
+            content_type: "image/png",
+        },
+        description: "Funddertem promo art"
+    };
 
-export default function undertem(data)
-{
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
         data:

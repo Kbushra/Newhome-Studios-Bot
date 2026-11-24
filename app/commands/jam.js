@@ -11,11 +11,11 @@ const JAMS =
     AUTUMN2026: "autumn2026"
 };
 
-export function jam_action(data)
+export function jam_action(body)
 {
-    switch (data.options[0].value)
+    switch (body.data.options[0].value)
     {
-        case JAMS.AUTUMN2026: return autumn2026(data);
+        case JAMS.AUTUMN2026: return autumn2026(body);
     }
 
     return {

@@ -5,7 +5,7 @@ import
     InteractionResponseType
 } from "discord-api-types/v10";
 
-export default function autumn2026(data)
+export default function autumn2026(body)
 {
     return {
         type: InteractionResponseType.ChannelMessageWithSource,

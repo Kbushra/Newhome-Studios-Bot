@@ -16,11 +16,50 @@ const PROJECTS =
     FLOWEYTALE: "floweytale"
 };
 
-export function project_action(data)
+export function project_action(body)
 {
-    data = data.options[0];
-    if (data.name == "list")
+    const subcommand_data = body.data.options[0];
+    if (subcommand_data.name == "list")
     {
+        const complete = trim_lines_start
+        (`
+            # COMPLETE
+            - Herald of Giygas
+            - Undertale Alternate
+        `);
+        const in_progress = trim_lines_start
+        (`
+            # IN PROGRESS
+            - RB! Storyshift
+            - Floweytale
+            - Fountaintale
+            - Deltarune RP: The Legend
+            - Undertale New Legend
+            - Lacrimosa
+            - Poltergeist
+            - Undertale Fractured
+            - Undertale Key to Patience
+            - Deltarune Chapter 6: Remedy
+            - Five Nights at Freddy's: Under The Stage
+            - Undertem
+            - Dusttale
+            - Storyshift Overture
+            - Product Ruin
+            - Project Noir
+            - Undertale Fighting Spirit
+            - Under Blue Skies
+            - Beyonddream
+            - Wait for Me
+            - Undertale Purple
+        `);
+        const moved_away = trim_lines_start
+        (`
+            # PROJECTS MOVED AWAY
+            - Deltarune Uzumaki
+            - Undertale Plus
+            - Unizone's Distrust
+        `);
+
         return {
             type: InteractionResponseType.ChannelMessageWithSource,
             data:
@@ -31,52 +70,48 @@ export function project_action(data)
                     type: ComponentType.Container,
                     accent_color: 0xFFFFFF,
                     components:
-                    [{
-                        type: ComponentType.TextDisplay,
-                        content: trim_lines_start
-                        (`
-                            # COMPLETE
-                            - Herald of Giygas
-                            - Undertale Alternate
-
-                            # IN PROGRESS
-                            - RB! Storyshift
-                            - Floweytale
-                            - Fountaintale
-                            - Deltarune RP: The Legend
-                            - Undertale New Legend
-                            - Lacrimosa
-                            - Poltergeist
-                            - Undertale Fractured
-                            - Undertale Key to Patience
-                            - Deltarune Chapter 6: Remedy
-                            - Five Nights at Freddy's: Under The Stage
-                            - Undertem
-                            - Dusttale
-                            - Storyshift Overture
-                            - Product Ruin
-                            - Project Noir
-                            - Undertale Fighting Spirit
-                            - Under Blue Skies
-                            - Beyonddream
-                            - Wait for Me
-                            - Undertale Purple
-                            
-                            # PROJECTS MOVED AWAY
-                            - Deltarune Uzumaki
-                            - Undertale Plus
-                            - Unizone's Distrust
-                        `)
-                    }]
+                    [
+                        {
+                            type: ComponentType.ActionRow,
+                            components:
+                            [{
+                                type: ComponentType.StringSelect,
+                                custom_id: "category",
+                                placeholder: "Category?",
+                                options:
+                                [
+                                    {
+                                        label: "Complete",
+                                        value: "complete",
+                                        description: "Projects that have been completed."
+                                    },
+                                    {
+                                        label: "In Progress",
+                                        value: "in_progress",
+                                        description: "Projects that are being actively developed."
+                                    },
+                                    {
+                                        label: "Moved Away",
+                                        value: "moved_away",
+                                        description: "Projects that are continuing development outside of Newhome."
+                                    }
+                                ]
+                            }]
+                        },
+                        {
+                            type: ComponentType.TextDisplay,
+                            content: in_progress
+                        }
+                    ]
                 }]
             }
         };
     }
 
-    switch (data.options[0].value)
+    switch (subcommand_data.options[0].value)
     {
-        case PROJECTS.UNDERTEM: return undertem(data);
-        case PROJECTS.FLOWEYTALE: return floweytale(data);
+        case PROJECTS.UNDERTEM: return undertem(body);
+        case PROJECTS.FLOWEYTALE: return floweytale(body);
     }
 
     return {
