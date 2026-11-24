@@ -16,8 +16,8 @@
   "main": "app/app.js",
   "scripts": {
     "build": "",
-    "start": "node api/listener.js",
-    "commands": "node api/commands.js"
+    "start": "node app/listener.js",
+    "commands": "node app/commands.js"
   },
   "dependencies": {
     "discord-api-types": "^0.38.60",

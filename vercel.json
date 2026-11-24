@@ -8,5 +8,5 @@
     "buildCommand": "npm run build",
     "outputDirectory": "public/",
     
-    "rewrites": [{ "source": "/(.*)", "destination": "/api/function/" }]
+    "rewrites": [{ "source": "/(.*)", "destination": "/app/api/function/" }]
 }
