@@ -1,1 +1,0 @@
-export default function trim_lines_start(str) { return str.replace(/^[ \t]+/gm, ""); }
