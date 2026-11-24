@@ -20,7 +20,7 @@ export function jam_action(data)
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
-        data: { content: "That jam is not implemented yet!\n~# help me" }
+        data: { content: "That jam is not implemented yet!\n-# help me" }
     };
 }
 

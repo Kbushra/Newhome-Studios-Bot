@@ -28,7 +28,7 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
         const command = data.name;
         switch (command)
         {
-            case "info": console.log(info_action(data)); return;
+            case "info": res.send(info_action(data)); return;
             case "project": res.send(project_action(data)); return;
             case "jam": res.send(jam_action(data)); return;
             case "open-hires": res.send(open_hires_action(data)); return;
@@ -38,7 +38,7 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
         res.send
         ({
             type: InteractionResponseType.CHANNEL_MESSAGE_WITH_SOURCE,
-            data: { content: "That command is not implemented yet!\n~# help me" }
+            data: { content: "That command is not implemented yet!\n-# help me" }
         });
         return;
     }

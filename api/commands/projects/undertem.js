@@ -19,7 +19,7 @@ export default function undertem(data)
                 components:
                 [{
                     type: ComponentType.TextDisplay,
-                    content: "When the tem is under...\n~# And when the hash is browning?"
+                    content: "When the tem is under...\n-# And when the hash is browning?"
                 }]
             }]
         }

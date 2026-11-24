@@ -23,7 +23,7 @@ export function project_action(data)
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
-        data: { content: "That project is not implemented yet!\n~# help me" }
+        data: { content: "That project is not implemented yet!\n-# help me" }
     };
 }
 
