@@ -8,7 +8,7 @@ import
 export function open_roles_action(data)
 {
     return {
-        type: InteractionResponseType.CHANNEL_MESSAGE_WITH_SOURCE,
+        type: InteractionResponseType.ChannelMessageWithSource,
         data:
         {
             flags: MessageFlags.IsComponentsV2,
