@@ -4,6 +4,7 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
+import trim_lines_start from "../../trim-line-start.js";
 
 const image_url = "https://newhome-studios-bot.vercel.app/assets/images/undertem";
 const ruins_media =
@@ -44,17 +45,17 @@ export default function undertem(data)
                 [
                     {
                         type: ComponentType.TextDisplay,
-                        content:
-                        `
+                        content: trim_lines_start
+                        (`
                             # Undertem
                             Soundcloud: https://soundcloud.com/mediaocre
                             Gamejolt: https://gamejolt.com/games/undertem/1059876
                             Youtube: https://www.youtube.com/channel/UCfIU7VrbukxsHEFDUFtKiEA
                             **Funddertem (available to play)**: https://keepchatting.itch.io/funddertem
-                            
+
                             An AU that takes place when Frisk fell down 100 years later than they should have.
                             The Temmies revolted against the rest of monsterkind and set up a dictatorship.
-                        `.replace("\t", "")
+                        `)
                     },
                     {
                         type: ComponentType.MediaGallery,

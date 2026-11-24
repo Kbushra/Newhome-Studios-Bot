@@ -8,6 +8,7 @@ import
 
 import undertem from "./projects/undertem.js";
 import floweytale from "./projects/floweytale.js";
+import trim_lines_start from "../trim-line-start.js";
 
 const PROJECTS =
 {
@@ -32,8 +33,8 @@ export function project_action(data)
                     components:
                     [{
                         type: ComponentType.TextDisplay,
-                        content:
-                        `
+                        content: trim_lines_start
+                        (`
                             # COMPLETE
                             - Herald of Giygas
                             - Undertale Alternate
@@ -65,7 +66,7 @@ export function project_action(data)
                             - Deltarune Uzumaki
                             - Undertale Plus
                             - Unizone's Distrust
-                        `.replace("\t", "")
+                        `)
                     }]
                 }]
             }
