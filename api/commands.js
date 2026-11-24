@@ -1,40 +1,11 @@
-import PROJECTS from "./projects.js";
 import { configDotenv } from "dotenv";
 configDotenv();
 
+import { info_command } from "./commands/info.js";
+import { projects_command } from "./commands/projects.js";
+
 const url = `https://discord.com/api/v10/applications/${process.env.APP_ID}/commands`;
-const commands =
-[
-    {
-        name: "info",
-        description: "Get some info about Newhome Studios."
-    },
-    {
-        name: "project",
-        description: "Get some info about an affiliated project.",
-        options:
-        [
-            {
-                type: 3, //string
-                name: "name",
-                description: "The name of the project.",
-                required: true,
-                
-                choices:
-                [
-                    {
-                        name: "Undertem",
-                        value: PROJECTS.UNDERTEM
-                    },
-                    {
-                        name: "Floweytale",
-                        value: PROJECTS.FLOWEYTALE
-                    }
-                ]
-            }
-        ]
-    }
-];
+const commands = [info_command, projects_command];
 
 try
 {
