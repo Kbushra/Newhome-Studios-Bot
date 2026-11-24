@@ -25,8 +25,7 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
 
     if (req.body.type == InteractionType.APPLICATION_COMMAND)
     {
-        const command = data.name;
-        switch (command)
+        switch (req.body.data.name)
         {
             case "info": res.send(info_action(req.body)); return;
             case "project": res.send(project_action(req.body)); return;
