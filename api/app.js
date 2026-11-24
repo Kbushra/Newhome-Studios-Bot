@@ -9,8 +9,11 @@ import express from  "express";
 import { configDotenv } from "dotenv";
 configDotenv();
 
-import { info_action } from "./commands/info";
-import { projects_action } from "./commands/projects";
+import { info_action } from "./commands/info.js";
+import { project_action } from "./commands/project.js";
+import { jam_action } from "./commands/jam.js";
+import { open_hires_action } from "./commands/open-hires.js";
+import { open_roles_action } from "./commands/open-roles.js";
 
 const app = express();
 
@@ -23,16 +26,20 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
     if (type == InteractionType.APPLICATION_COMMAND)
     {
         const command = data.name;
-        if (command == "info") { res.send(info_action(data)); }
-        else if (command == "project") { res.send(projects_action(data)); }
-        else
+        switch (command)
         {
-            res.send
-            ({
-                type: InteractionResponseType.CHANNEL_MESSAGE_WITH_SOURCE,
-                data: { content: "That command is not implemented yet!\n~# help me" }
-            });
+            case "info": res.send(info_action(data)); return;
+            case "project": res.send(project_action(data)); return;
+            case "jam": res.send(jam_action(data)); return;
+            case "open-hires": res.send(open_hires_action(data)); return;
+            case "open-roles": res.send(open_roles_action(data)); return;
         }
+
+        res.send
+        ({
+            type: InteractionResponseType.CHANNEL_MESSAGE_WITH_SOURCE,
+            data: { content: "That command is not implemented yet!\n~# help me" }
+        });
         return;
     }
 

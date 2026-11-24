@@ -5,7 +5,7 @@ import
     InteractionResponseType
 } from "discord-api-types/v10";
 
-export default function Floweytale(data)
+export default function floweytale(data)
 {
     return {
         type: InteractionResponseType.CHANNEL_MESSAGE_WITH_SOURCE,

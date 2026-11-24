@@ -13,7 +13,7 @@ const PROJECTS =
     FLOWEYTALE: "floweytale"
 };
 
-export function projects_action(data)
+export function project_action(data)
 {
     switch (data.options[0].value)
     {
@@ -27,7 +27,7 @@ export function projects_action(data)
     };
 }
 
-export const projects_command = 
+export const project_command = 
 {
     name: "project",
     description: "Get some info about an affiliated project.",

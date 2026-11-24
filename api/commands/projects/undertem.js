@@ -5,7 +5,7 @@ import
     InteractionResponseType
 } from "discord-api-types/v10";
 
-export default function Undertem(data)
+export default function undertem(data)
 {
     return {
         type: InteractionResponseType.CHANNEL_MESSAGE_WITH_SOURCE,

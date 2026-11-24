@@ -2,10 +2,13 @@ import { configDotenv } from "dotenv";
 configDotenv();
 
 import { info_command } from "./commands/info.js";
-import { projects_command } from "./commands/projects.js";
+import { project_command } from "./commands/project.js";
+import { jam_command } from "./commands/jam.js";
+import { open_hires_command } from "./commands/open-hires.js";
+import { open_roles_command } from "./commands/open-roles.js";
 
 const url = `https://discord.com/api/v10/applications/${process.env.APP_ID}/commands`;
-const commands = [info_command, projects_command];
+const commands = [info_command, project_command, jam_command, open_hires_command, open_roles_command];
 
 try
 {
