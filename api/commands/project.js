@@ -61,11 +61,11 @@ export function project_action(data)
                             - Wait for Me
                             - Undertale Purple
                             
-                            ## PROJECTS MOVED AWAY
+                            # PROJECTS MOVED AWAY
                             - Deltarune Uzumaki
                             - Undertale Plus
                             - Unizone's Distrust
-                        `
+                        `.replace("\t", "")
                     }]
                 }]
             }

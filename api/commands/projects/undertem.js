@@ -51,9 +51,10 @@ export default function undertem(data)
                             Gamejolt: https://gamejolt.com/games/undertem/1059876
                             Youtube: https://www.youtube.com/channel/UCfIU7VrbukxsHEFDUFtKiEA
                             **Funddertem (available to play)**: https://keepchatting.itch.io/funddertem
+                            
                             An AU that takes place when Frisk fell down 100 years later than they should have.
                             The Temmies revolted against the rest of monsterkind and set up a dictatorship.
-                        `
+                        `.replace("\t", "")
                     },
                     {
                         type: ComponentType.MediaGallery,
