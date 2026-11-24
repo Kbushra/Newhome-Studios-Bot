@@ -19,7 +19,7 @@ export function open_hires_action(data)
                 components:
                 [{
                     type: ComponentType.TextDisplay,
-                    content: "Some open roles on NHS projects: *insert stuff*"
+                    content: "Some open hires on NHS projects: *insert stuff*"
                 }]
             }]
         }

@@ -29,20 +29,18 @@ export const jam_command =
     name: "jam",
     description: "Get some info about a jam that Newhome hosted.",
     options:
-    [
-        {
-            type: ApplicationCommandOptionType.String,
-            name: "date",
-            description: "The date of the jam.",
-            required: true,
-            
-            choices:
-            [
-                {
-                    name: "Autumn 2026",
-                    value: JAMS.AUTUMN2026
-                }
-            ]
-        }
-    ]
+    [{
+        type: ApplicationCommandOptionType.String,
+        name: "date",
+        description: "The date of the jam.",
+        required: true,
+        
+        choices:
+        [
+            {
+                name: "Autumn 2026",
+                value: JAMS.AUTUMN2026
+            }
+        ]
+    }]
 };

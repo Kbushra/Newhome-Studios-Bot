@@ -14,6 +14,7 @@ import { project_action } from "./commands/project.js";
 import { jam_action } from "./commands/jam.js";
 import { open_hires_action } from "./commands/open-hires.js";
 import { open_roles_action } from "./commands/open-roles.js";
+import path from "path";
 
 const app = express();
 
@@ -46,6 +47,8 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
     res.status(400).send("Request data not supported.");
 });
 
-app.use((req, res) => { res.status(404).send("Endpoint not found..."); })
+const public_path = path.join(process.cwd(), "public");
+app.use(express.static(public_path));
+app.use((req, res) => { res.sendStatus(404); })
 
 export default app;

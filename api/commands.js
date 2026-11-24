@@ -27,7 +27,7 @@ try
     if (!res.ok)
     {
         const data = await res.json();
-        console.log(data);
+        console.log(JSON.stringify(data));
     }
     else { console.log("Commands added successfully!"); }
 }
