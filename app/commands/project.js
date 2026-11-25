@@ -59,9 +59,21 @@ export function project_action(body)
             - Undertale Plus
             - Unizone's Distrust
         `);
+        
+        const category_updated = body.type == InteractionType.MESSAGE_COMPONENT;
+        let display = complete;
+        if (category_updated)
+        {
+            switch (values[0])
+            {
+                case "complete": display = complete; break;
+                case "in_progress": display = in_progress; break;
+                case "moved_away": display = moved_away; break;
+            }
+        }
 
         return {
-            type: InteractionResponseType.ChannelMessageWithSource,
+            type: (category_updated) ? InteractionResponseType.UpdateMessage : InteractionResponseType.ChannelMessageWithSource,
             data:
             {
                 flags: MessageFlags.IsComponentsV2,
@@ -83,7 +95,8 @@ export function project_action(body)
                                     {
                                         label: "Complete",
                                         value: "complete",
-                                        description: "Projects that have been completed."
+                                        description: "Projects that have been completed.",
+                                        default: true
                                     },
                                     {
                                         label: "In Progress",
@@ -100,7 +113,7 @@ export function project_action(body)
                         },
                         {
                             type: ComponentType.TextDisplay,
-                            content: in_progress
+                            content: display
                         }
                     ]
                 }]

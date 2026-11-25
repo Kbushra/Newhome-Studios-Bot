@@ -42,7 +42,15 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
         return;
     }
 
-    res.status(400).send("Request data not supported.");
+    if (req.body.type == InteractionType.MESSAGE_COMPONENT)
+    {
+        switch (req.body.data.name)
+        {
+            case "project": res.send(project_action(req.body)); return;
+        }
+    }
+
+    res.status(400).send("That interaction is not implemented yet!\n-# help me");
 });
 
 const public_path = path.join(process.cwd(), "public");
