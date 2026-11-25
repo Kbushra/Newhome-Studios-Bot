@@ -6,9 +6,10 @@ import { project_command } from "./commands/project.js";
 import { jam_command } from "./commands/jam.js";
 import { open_hires_command } from "./commands/open-hires.js";
 import { open_roles_command } from "./commands/open-roles.js";
+import { faq_command } from "./commands/faq.js";
 
 const url = `https://discord.com/api/v10/applications/${process.env.APP_ID}/commands`;
-const commands = [info_command, project_command, jam_command, open_hires_command, open_roles_command];
+const commands = [info_command, faq_command, project_command, jam_command, open_hires_command, open_roles_command];
 
 try
 {

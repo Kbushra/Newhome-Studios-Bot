@@ -26,6 +26,7 @@ export function open_roles_action(body)
                         Many of our projects have been able to progress without extra assistance, but some are still refining or assembling their team.
                         To decide which of these you may want to take a look at, use the \`/project info\` command.
                         Roles that are **bolded** are urgently needed.
+                        
                         Core Dusttale - Programmers (Gamemaker)
                         Storyshift Overture - Writers
                         Product Ruin - **Programmers (Gamemaker)**, **Artists (Sprite, Tileset)**, Writer
