@@ -32,13 +32,13 @@ export function faq_action(body)
     const invite_people = trim_lines_start
     (`
         # How do I invite other people?
-        Use the #create-tickets channel on the server to create a ticket for inviting other people to NHS.
+        Use the #create-tickets channel on our server to create a ticket for inviting other people to NHS.
         If they're part of your team, you can simply tell us their usernames and we'll give links. Otherwise, make sure to send some of their work so we can judge whether they're fit for Newhome Studios.
     `);
     const submit_projects = trim_lines_start
     (`
         # How do I submit my own projects?
-        Use the #create-tickets channel to create a ticket for submitting a project.
+        Use the #create-tickets channel on our server to create a ticket for submitting a project.
         Make sure to send info of development and such so we can judge whether the project is a fit for Newhome Studios.
         We look for motivated leads who can make the most out of their team no matter the circumstances, as well as unique project ideas.
     `);

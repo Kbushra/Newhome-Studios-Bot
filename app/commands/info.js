@@ -45,6 +45,8 @@ export function info_action(body)
                             We are a collective of UTDR creators who are willing to assist each other with their ambitions.
                             Our Discord server provides resources on different skills, and strives to harbour a friendly community.
                             If you would like to join Newhome, whether to partner a project, be hired into staff or look for new projects, you can create a ticket on the server to have your request reviewed.
+
+                            Questions about us? Email \`newhomesocials@gmail.com\`.
                         `)
                     },
                     {
