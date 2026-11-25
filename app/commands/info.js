@@ -4,9 +4,23 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
+import trim_lines_start from "../trim-line-start.js";
 
 export function info_action(body)
 {
+    const image_url = "https://newhome-studios-bot.vercel.app/assets/images";
+    const wave_media =
+    {
+        media:
+        {
+            url: `${image_url}/wave.png`,
+            width: 320,
+            height: 320,
+            content_type: "image/png",
+        },
+        description: "Iku Wave"
+    };
+
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
         data:
@@ -17,10 +31,27 @@ export function info_action(body)
                 type: ComponentType.Container,
                 accent_color: 0xFFFFFF,
                 components:
-                [{
-                    type: ComponentType.TextDisplay,
-                    content: "Hi, it's me, the Newhome Studios guy."
-                }]
+                [
+                    {
+                        type: ComponentType.TextDisplay,
+                        content: trim_lines_start
+                        (`
+                            # Newhome Studios
+                            Youtube: https://www.youtube.com/@NewhomeStudios
+                            Discord: https://discord.gg/ZmUPheWcs2
+                            Bluesky: https://bsky.app/profile/newhomestudios.bsky.social
+                            Twitter: https://x.com/NewhomeStudios/
+
+                            We are a collective of UTDR creators who are willing to assist each other with their ambitions.
+                            Our Discord server provides resources on different skills, and strives to harbour a friendly community.
+                            If you would like to join Newhome, whether to partner a project, be hired into staff or look for new projects, you can create a ticket on the server to have your request reviewed.
+                        `)
+                    },
+                    {
+                        type: ComponentType.MediaGallery,
+                        items: [wave_media]
+                    }
+                ]
             }]
         }
     };

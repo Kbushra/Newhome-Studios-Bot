@@ -4,6 +4,7 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
+import trim_lines_start from "../trim-line-start.js";
 
 export function open_roles_action(body)
 {
@@ -19,7 +20,21 @@ export function open_roles_action(body)
                 components:
                 [{
                     type: ComponentType.TextDisplay,
-                    content: "Some open roles on NHS projects: *insert stuff*"
+                    content: trim_lines_start
+                    (`
+                        # Open Roles
+                        Many of our projects have been able to progress without extra assistance, but some are still refining or assembling their team.
+                        To decide which of these you may want to take a look at, use the \`/project info\` command.
+                        Roles that are **bolded** are urgently needed.
+                        Core Dusttale - Programmers (Gamemaker)
+                        Storyshift Overture - Writers
+                        Product Ruin - **Programmers (Gamemaker)**, **Artists (Sprite, Tileset)**, Writer
+                        Project Noir - Musicians
+                        Under Blue Skies - Musicians
+                        Beyonddream - **Programmers (Gamemaker)**, **Artists (Tileset)**, Musicians
+                        Wait for Me - **Programmers (Gamemaker)**
+                        UT Purple - **Programmers (Gamemaker)**
+                    `)
                 }]
             }]
         }

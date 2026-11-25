@@ -4,6 +4,7 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
+import trim_lines_start from "../trim-line-start.js";
 
 export function open_hires_action(body)
 {
@@ -19,7 +20,25 @@ export function open_hires_action(body)
                 components:
                 [{
                     type: ComponentType.TextDisplay,
-                    content: "Some open hires on NHS projects: *insert stuff*"
+                    content: trim_lines_start
+                    (`
+                        # Open Hiring
+                        Newhome is currently looking for people to join the **Social Media Team** and **Website Team**.
+
+                        ## Social Media
+                        Writer roles: Socials Post Writers, Video Scriptwriter, Video Planner
+                        Artist roles: Socials Post Artist, Video Artist, Video Thumbnail Artist, Video Concept Artist
+                        Musician roles: Video Musician
+                        Programming roles: Video Animation Engine Programmer
+                        Editor roles: Video Editor
+                        Voice Actor roles: Video VA
+
+                        ## Website Team
+                        Writer roles: Website Writer
+                        Artist roles: Low-res Artist, High-res Artist, Concept Artist
+                        Musician roles: Website Musician
+                        Programming roles: Website Programmer (React-based)
+                    `)
                 }]
             }]
         }
