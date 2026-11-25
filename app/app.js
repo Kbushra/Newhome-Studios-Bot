@@ -20,10 +20,10 @@ const app = express();
 
 app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (req, res) =>
 {
-    if (req.body.type == InteractionType.PING)
+    if (req.body.type === InteractionType.PING)
         { res.send({ type: InteractionResponseType.PONG }); return; }
 
-    if (req.body.type == InteractionType.APPLICATION_COMMAND)
+    if (req.body.type === InteractionType.APPLICATION_COMMAND)
     {
         switch (req.body.data.name)
         {
@@ -42,12 +42,31 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
         return;
     }
 
-    if (req.body.type == InteractionType.MESSAGE_COMPONENT)
+    if (req.body.type === InteractionType.MESSAGE_COMPONENT)
     {
-        switch (req.body.data.name)
+        const id = req.body.data.custom_id;
+        const bar_index = id.indexOf("|");
+        if (bar_index === -1)
         {
-            case "project": res.send(project_action(req.body)); return;
+            res.send
+            ({
+                type: InteractionResponseType.UPDATE_MESSAGE,
+                data: { content: "The programmer did not follow the `command name|id` syntax...\n-# help me" }
+            });
+            return;
         }
+
+        switch (id.slice(0, bar_index))
+        {
+            case "project list": res.send(project_action(req.body)); return;
+        }
+
+        res.send
+        ({
+            type: InteractionResponseType.UPDATE_MESSAGE,
+            data: { content: "That component update is not implemented yet!\n-# help me" }
+        });
+        return;
     }
 
     res.status(400).send("That interaction is not implemented yet!\n-# help me");
