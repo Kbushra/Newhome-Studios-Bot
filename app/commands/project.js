@@ -87,17 +87,19 @@ function list_data(category)
                                 label: "Complete",
                                 value: "complete",
                                 description: "Projects that have been completed.",
-                                default: true
+                                default: (category === "complete")
                             },
                             {
                                 label: "In Progress",
                                 value: "in_progress",
-                                description: "Projects that are being actively developed."
+                                description: "Projects that are being actively developed.",
+                                default: (category === "in_progress")
                             },
                             {
                                 label: "Moved Away",
                                 value: "moved_away",
-                                description: "Projects that are continuing development outside of Newhome."
+                                description: "Projects that are continuing development outside of Newhome.",
+                                default: (category === "moved_away")
                             }
                         ]
                     }]
