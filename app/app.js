@@ -16,6 +16,7 @@ import { open_hires_action } from "./commands/open-hires.js";
 import { open_roles_action } from "./commands/open-roles.js";
 import path from "path";
 import { faq_action } from "./commands/faq.js";
+import { report_action } from "./commands/report.js";
 
 const app = express();
 
@@ -32,6 +33,7 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
             case "faq": res.send(faq_action(req.body)); return;
             case "project": res.send(project_action(req.body)); return;
             case "jam": res.send(jam_action(req.body)); return;
+            case "report": res.send(report_action(req.body)); return;
             case "open-hires": res.send(open_hires_action(req.body)); return;
             case "open-roles": res.send(open_roles_action(req.body)); return;
         }

@@ -8,12 +8,12 @@ import trim_lines_start from "../../trim-line-start.js";
 
 export default function floweytale(body)
 {
-    const image_url = "https://newhome-studios-bot.vercel.app/assets/images/floweytale";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/floweytale";
     const promo_media =
     {
         media:
         {
-            url: `${image_url}/promo.webp`,
+            url: `${url}/promo.webp`,
             width: 1346,
             height: 2430,
             content_type: "image/webp"
@@ -24,7 +24,7 @@ export default function floweytale(body)
     {
         media:
         {
-            url: `${image_url}/poster.webp`,
+            url: `${url}/poster.webp`,
             width: 2786,
             height: 5080,
             content_type: "image/webp",
@@ -54,6 +54,8 @@ export default function floweytale(body)
                             Youtube: <https://www.youtube.com/@Floweytale-project>
 
                             An Undertale prequel following Flowey's life in every timeline, with the demo featuring Flowey's first timeline.
+                            Takes a spin on the RPG elements of Undertale, making the game much more open-world with a branching narrative.
+                            Produced by **Team Thorn**.
                         `)
                     },
                     {

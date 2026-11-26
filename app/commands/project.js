@@ -7,14 +7,40 @@ import
     InteractionType
 } from "discord-api-types/v10";
 
-import undertem from "./projects/undertem.js";
+import beyonddream from "./projects/beyonddream.js";
+import ch6_remedy from "./projects/ch6-remedy.js";
+import drp_legend from "./projects/drp-legend.js";
+import dusttale from "./projects/dusttale.js";
 import floweytale from "./projects/floweytale.js";
+import fnaf_uts from "./projects/fnaf-uts.js";
+import fountaintale from "./projects/fountaintale.js";
+import undertem from "./projects/undertem.js";
+
 import trim_lines_start from "../trim-line-start.js";
 
 const PROJECTS =
 {
+    RB_STORYSHIFT: "rb_storyshift",
+    FLOWEYTALE: "floweytale",
+    FOUNTAINTALE: "fountaintale",
+    DRP_LEGEND: "drp_the_legend",
+    UT_NEW_LEGEND: "ut_new_legend",
+    LACRIMOSA: "lacrimosa",
+    POLTERGEIST: "poltergeist",
+    UT_FRACTURED: "ut_fractured",
+    KTP: "key_to_patience",
+    CH6_REMEDY: "ch6_remedy",
+    FNAF_UTS: "fnaf_under_the_stage",
     UNDERTEM: "undertem",
-    FLOWEYTALE: "floweytale"
+    DUSTTALE: "core_dusttale",
+    STORYSHIFT_OVERTURE: "storyshift_overture",
+    PRODUCT_RUIN: "product_ruin",
+    PROJECT_NOIR: "project_noir",
+    UT_FIGHTING_SPIRIT: "ut_fighting_spirit",
+    UNDER_BLUE_SKIES: "under_blue_skies",
+    BEYONDDREAM: "beyonddream",
+    WAIT_FOR_ME: "wait_for_me",
+    UT_PURPLE: "ut_purple"
 };
 
 function list_data(category)
@@ -134,8 +160,14 @@ export function project_action(body)
 
     switch (subcommand_data.options[0].value)
     {
-        case PROJECTS.UNDERTEM: return undertem(body);
+        case PROJECTS.BEYONDDREAM: return beyonddream(body);
+        case PROJECTS.CH6_REMEDY: return ch6_remedy(body);
+        case PROJECTS.DRP_LEGEND: return drp_legend(body);
+        case PROJECTS.DUSTTALE: return dusttale(body);
         case PROJECTS.FLOWEYTALE: return floweytale(body);
+        case PROJECTS.FNAF_UTS: return fnaf_uts(body);
+        case PROJECTS.FOUNTAINTALE: return fountaintale(body);
+        case PROJECTS.UNDERTEM: return undertem(body);
     }
 
     return {
@@ -170,12 +202,36 @@ export const project_command =
                 choices:
                 [
                     {
-                        name: "Undertem",
-                        value: PROJECTS.UNDERTEM
+                        name: "Beyonddream",
+                        value: PROJECTS.BEYONDDREAM
+                    },
+                    {
+                        name: "Chapter 6 Remedy",
+                        value: PROJECTS.CH6_REMEDY
+                    },
+                    {
+                        name: "Deltarune RP: The Legend",
+                        value: PROJECTS.DRP_LEGEND
+                    },
+                    {
+                        name: "Dusttale",
+                        value: PROJECTS.DUSTTALE
+                    },
+                    {
+                        name: "FNAF: Under the Stage",
+                        value: PROJECTS.FNAF_UTS
+                    },
+                    {
+                        name: "Fountaintale",
+                        value: PROJECTS.FOUNTAINTALE
                     },
                     {
                         name: "Floweytale",
                         value: PROJECTS.FLOWEYTALE
+                    },
+                    {
+                        name: "Undertem",
+                        value: PROJECTS.UNDERTEM
                     }
                 ]
             }]
