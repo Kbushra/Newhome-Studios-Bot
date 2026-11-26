@@ -5,6 +5,7 @@ import
     verifyKeyMiddleware
 } from "discord-interactions";
 
+import path from "path";
 import express from  "express";
 import { configDotenv } from "dotenv";
 configDotenv();
@@ -14,7 +15,6 @@ import { project_action } from "./commands/project.js";
 import { jam_action } from "./commands/jam.js";
 import { open_hires_action } from "./commands/open-hires.js";
 import { open_roles_action } from "./commands/open-roles.js";
-import path from "path";
 import { faq_action } from "./commands/faq.js";
 import { report_action } from "./commands/report.js";
 

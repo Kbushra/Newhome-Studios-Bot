@@ -14,8 +14,8 @@ export default function beyonddream(body)
         media:
         {
             url: `${url}/banner.png`,
-            width: 1280,
-            height: 960,
+            width: 2880,
+            height: 2160,
             content_type: "image/png"
         },
         description: "Banner art"

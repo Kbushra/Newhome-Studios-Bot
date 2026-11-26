@@ -5,11 +5,10 @@ import
     InteractionResponseType
 } from "discord-api-types/v10";
 import fs from "fs";
+import path from "path";
 
 export default function nov2026(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/reports/nov2026";
-
     let data = new FormData();
     data.append("payload_json", JSON.stringify
     ({
@@ -36,7 +35,8 @@ export default function nov2026(body)
         }
     }));
     
-    const report = fs.readFileSync("/assets/reports/nov2026/report.md", "utf8")
+    const public_path = path.join(process.cwd(), "public");
+    const report = fs.readFileSync(`${public_path}/assets/reports/nov2026/report.md`, "utf8")
     data.append("files[0]", new Blob([report]), "report.md");
     
     return data;
