@@ -51,6 +51,7 @@ export default function floweytale(body)
                             ## IN PROGRESS
                             Gamejolt: <https://gamejolt.com/games/Determination/922941>
                             Server: <https://discord.gg/rQsSjFRs2U>
+                            Website: <https://floweytale.org>
                             Youtube: <https://www.youtube.com/@Floweytale-project>
 
                             An Undertale prequel following Flowey's life in every timeline, with the demo featuring Flowey's first timeline.
