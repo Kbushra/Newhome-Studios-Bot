@@ -35,8 +35,9 @@ export default function nov2026(body)
         }
     }));
     
-    const public_path = path.join(process.cwd(), "public");
-    const report = fs.readFileSync(`${public_path}/assets/reports/nov2026/report.md`, "utf8")
+    const report_path = path.join(process.cwd(), "public", "assets", "reports", "nov2026", "report.md");
+    const report = fs.readFileSync(report_path, "utf8");
+    console.log(report);
     data.append("files[0]", new Blob([report]), "report.md");
     
     return data;

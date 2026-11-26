@@ -8,7 +8,7 @@ import trim_lines_start from "../../trim-line-start.js";
 
 export default function autumn2026(body)
 {
-    const image_url = "https://newhome-studios-bot.vercel.app/assets/images/autumn2026";
+    const image_url = "https://newhome-studios-bot.vercel.app/assets/jams/autumn2026";
     const ninja_ghost_buster_media =
     {
         media:

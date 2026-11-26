@@ -8,7 +8,7 @@ import trim_lines_start from "../trim-line-start.js";
 
 export function info_action(body)
 {
-    const image_url = "https://newhome-studios-bot.vercel.app/assets/images";
+    const image_url = "https://newhome-studios-bot.vercel.app/assets";
     const wave_media =
     {
         media:
