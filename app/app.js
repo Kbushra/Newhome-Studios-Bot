@@ -38,11 +38,7 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
             case "report":
                 const data = report_action(req.body);
                 const encoder = new FormDataEncoder(data);
-                res.send
-                ({
-                    type: InteractionResponseType.CHANNEL_MESSAGE_WITH_SOURCE,
-                    data: { content: "That command is not implemented yet!\n-# help me" }
-                });
+                res.send("hi");
                 //res.setHeaders(encoder.headers);
                 //res.send(Readable.from(encoder.encode()));
             return;
