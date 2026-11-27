@@ -47,15 +47,12 @@ export default function undertem(body)
                         type: ComponentType.TextDisplay,
                         content: trim_lines_start
                         (`
-                            # Undertem
+                            # Lacrimosa
                             ## IN PROGRESS
-                            Soundcloud: https://soundcloud.com/mediaocre
-                            Gamejolt: https://gamejolt.com/games/undertem/1059876
-                            Youtube: https://www.youtube.com/channel/UCfIU7VrbukxsHEFDUFtKiEA
-                            **Funddertem (available to play)**: https://keepchatting.itch.io/funddertem
+                            Soundcloud: <https://soundcloud.com/your_funeral>
+                            Server: <https://discord.gg/GmCjyJhWW9>
 
-                            An AU that takes place when Frisk fell down 100 years later than they should have.
-                            The Temmies revolted against the rest of monsterkind and set up a dictatorship.
+                            A new Dusttale take, with amazing art and battle ui, as well as a TP mechanic.
                         `)
                     },
                     {

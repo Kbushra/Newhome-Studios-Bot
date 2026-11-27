@@ -9,27 +9,16 @@ import trim_lines_start from "../../trim-line-start.js";
 export default function undertem(body)
 {
     const image_url = "https://newhome-studios-bot.vercel.app/assets/images/undertem";
-    const ruins_media =
+    const entrance_media =
     {
         media:
         {
-            url: `${image_url}/ruins.png`,
-            width: 1280,
-            height: 720,
+            url: `${image_url}/entrance.png`,
+            width: 631,
+            height: 477,
             content_type: "image/png"
         },
-        description: "Ruins promo art"
-    };
-    const funddertem_media =
-    {
-        media:
-        {
-            url: `${image_url}/funddertem.png`,
-            width: 1240,
-            height: 1240,
-            content_type: "image/png",
-        },
-        description: "Funddertem promo art"
+        description: "New area entrance"
     };
 
     return {
@@ -47,20 +36,17 @@ export default function undertem(body)
                         type: ComponentType.TextDisplay,
                         content: trim_lines_start
                         (`
-                            # Undertem
+                            # Undertale Key to Patience
                             ## IN PROGRESS
-                            Soundcloud: https://soundcloud.com/mediaocre
-                            Gamejolt: https://gamejolt.com/games/undertem/1059876
-                            Youtube: https://www.youtube.com/channel/UCfIU7VrbukxsHEFDUFtKiEA
-                            **Funddertem (available to play)**: https://keepchatting.itch.io/funddertem
-
-                            An AU that takes place when Frisk fell down 100 years later than they should have.
-                            The Temmies revolted against the rest of monsterkind and set up a dictatorship.
+                            Gamejolt: <https://gamejolt.com/games/UT_ktp/1049095>
+                            Twitter: <https://x.com/UT_KTP>
+                            
+                            A patience soul take following Evelyn through new areas, with Toriel still being the Queen.
                         `)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [ruins_media, funddertem_media]
+                        items: [entrance_media]
                     }
                 ]
             }]
