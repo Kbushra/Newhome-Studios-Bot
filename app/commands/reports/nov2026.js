@@ -14,23 +14,27 @@ export default async function nov2026(body)
     let data = new FormData();
     data.append("payload_json", JSON.stringify
     ({
-        flags: MessageFlags.IsComponentsV2,
-        components:
-        [{
-            type: ComponentType.Container,
-            accent_color: 0xFFFFFF,
+        type: InteractionResponseType.ChannelMessageWithSource,
+        data:
+        {
+            flags: MessageFlags.IsComponentsV2,
             components:
             [{
-                type: ComponentType.File,
-                file: "attachment://report.md"
+                type: ComponentType.Container,
+                accent_color: 0xFFFFFF,
+                components:
+                [{
+                    type: ComponentType.File,
+                    file: "attachment://report.md"
+                }]
+            }],
+            attachments:
+            [{
+                id: 0,
+                filename: "report.md",
+                description: "The report for November 2026"
             }]
-        }],
-        attachments:
-        [{
-            id: 0,
-            filename: "report.md",
-            description: "The report for November 2026"
-        }]
+        }
     }));
     
     const report_path = path.join(process.cwd(), "public", "assets", "reports", "nov2026", "report.md");
