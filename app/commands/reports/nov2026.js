@@ -39,5 +39,6 @@ export default function nov2026(body)
     const report = fs.readFileSync(report_path, "utf8");
     data.append("files[0]", new Blob([report]), "report.md");
     
+    console.log(data);
     return data;
 }

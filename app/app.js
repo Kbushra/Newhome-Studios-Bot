@@ -22,7 +22,6 @@ const app = express();
 
 app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (req, res) =>
 {
-    console.log(req.body);
     if (req.body.type === InteractionType.PING)
         { res.send({ type: InteractionResponseType.PONG }); return; }
 
