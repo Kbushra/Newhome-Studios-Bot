@@ -35,7 +35,8 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
             case "project": res.send(project_action(req.body)); return;
             case "jam": res.send(jam_action(req.body)); return;
             case "report":
-                const encoder = new FormDataEncoder(report_action(req.body));
+                const data = report_action(req.body); console.log(data);
+                const encoder = new FormDataEncoder(data); console.log(encoder);
                 res.set(encoder.headers);
                 for await (const chunk of encoder.encode()) { res.write(chunk); }
                 res.end();
