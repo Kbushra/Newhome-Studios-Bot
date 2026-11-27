@@ -39,6 +39,7 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
                 const encoder = new FormDataEncoder(data); console.log(encoder);
                 res.set(encoder.headers);
                 for await (const chunk of encoder.encode()) { res.write(chunk); }
+                console.log("done writing");
                 res.end();
             return;
             case "open-hires": res.send(open_hires_action(req.body)); return;
