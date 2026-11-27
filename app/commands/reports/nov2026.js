@@ -42,7 +42,7 @@ export default function nov2026(body)
     data.append("files[0]", new Blob([report]), "report.md");
 
     const url = `https://discord.com/api/v10/webhooks/${process.env.APP_ID}/${body.token}/messages/@original`;
-    fetch(url, { method: "PATCH", body: data });
+    fetch(url, { method: "PATCH", body: data }).then(() => console.log(url));
     
     return { type: InteractionResponseType.DeferredChannelMessageWithSource };
 }
