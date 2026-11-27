@@ -37,7 +37,6 @@ export default function nov2026(body)
     
     const report_path = path.join(process.cwd(), "public", "assets", "reports", "nov2026", "report.md");
     const report = fs.readFileSync(report_path, "utf8");
-    console.log(report);
     data.append("files[0]", new Blob([report]), "report.md");
     
     return data;
