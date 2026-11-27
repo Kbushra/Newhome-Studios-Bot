@@ -20,17 +20,12 @@ export default async function nov2026(body)
             flags: MessageFlags.IsComponentsV2,
             components:
             [{
-                type: ComponentType.Container,
-                accent_color: 0xFFFFFF,
-                components:
-                [{
-                    type: ComponentType.File,
-                    file:
-                    {
-                        url: "attachment://report.md",
-                        content_type: "text/plain"
-                    }
-                }]
+                type: ComponentType.File,
+                file:
+                {
+                    url: "attachment://report.md",
+                    content_type: "text/plain"
+                }
             }],
             attachments:
             [{
@@ -46,7 +41,5 @@ export default async function nov2026(body)
     data.append("files[0]", new Blob([report]), "report.md");
 
     const res = await fetch(`https://discord.com/api/v10/interactions/${body.id}/${body.token}/callback`, { method: "POST", body: data });
-    console.log(`Status ${res.status}, Body ${await res.text()}`);
-
     return {};
 }
