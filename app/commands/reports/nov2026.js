@@ -40,10 +40,6 @@ export default function nov2026(body)
     const report_path = path.join(process.cwd(), "public", "assets", "reports", "nov2026", "report.md");
     const report = fs.readFileSync(report_path, "utf8");
     data.append("files[0]", new Blob([report]), "report.md");
-
-    const url = `https://discord.com/api/v10/webhooks/${process.env.APP_ID}/${body.token}/messages/@original`;
-    setTimeout(() => fetch(url, { method: "PATCH", body: data }), 0);
-    console.log(url);
     
-    return { type: InteractionResponseType.DeferredChannelMessageWithSource };
+    return [{ type: InteractionResponseType.DeferredChannelMessageWithSource }, data];
 }

@@ -33,7 +33,11 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
             case "faq": res.send(faq_action(req.body)); return;
             case "project": res.send(project_action(req.body)); return;
             case "jam": res.send(jam_action(req.body)); return;
-            case "report": res.send(report_action(req.body)); return;
+            case "report":
+                const data = report_action(req.body);
+                res.send(data[0]);
+                fetch(`https://discord.com/api/v10/webhooks/${process.env.APP_ID}/${req.body.token}/messages/@original`, { method: "PATCH", body: data[1] });
+            return;
             case "open-hires": res.send(open_hires_action(req.body)); return;
             case "open-roles": res.send(open_roles_action(req.body)); return;
         }
