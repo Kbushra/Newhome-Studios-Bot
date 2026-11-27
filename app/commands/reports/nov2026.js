@@ -6,6 +6,8 @@ import
 } from "discord-api-types/v10";
 import fs from "fs";
 import path from "path";
+import { configDotenv } from "dotenv";
+configDotenv();
 
 export default function nov2026(body)
 {
@@ -38,6 +40,9 @@ export default function nov2026(body)
     const report_path = path.join(process.cwd(), "public", "assets", "reports", "nov2026", "report.md");
     const report = fs.readFileSync(report_path, "utf8");
     data.append("files[0]", new Blob([report]), "report.md");
+
+    const url = `https://discord.com/api/v10/webhooks/${process.env.APP_ID}/${body.token}`;
+    fetch(url, { method: "POST", body: data });
     
-    return data;
+    return { type: InteractionResponseType.DeferredChannelMessageWithSource };
 }
