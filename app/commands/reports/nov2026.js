@@ -17,12 +17,7 @@ export default async function nov2026(body)
         type: InteractionResponseType.ChannelMessageWithSource,
         data:
         {
-            flags: MessageFlags.IsComponentsV2,
-            components:
-            [{
-                type: ComponentType.File,
-                file: { url: "attachment://report.md" }
-            }],
+            content: "November 2026 report attached:",
             attachments:
             [{
                 id: 0,
@@ -36,6 +31,6 @@ export default async function nov2026(body)
     const report = fs.readFileSync(report_path, "utf8");
     data.append("files[0]", new Blob([report]), "report.md");
 
-    const res = await fetch(`https://discord.com/api/v10/interactions/${body.id}/${body.token}/callback`, { method: "POST", body: data });
+    await fetch(`https://discord.com/api/v10/interactions/${body.id}/${body.token}/callback`, { method: "POST", body: data });
     return {};
 }
