@@ -37,8 +37,8 @@ export default async function nov2026(body)
     const report = fs.readFileSync(report_path, "utf8");
     data.append("files[0]", new Blob([report]), "report.md");
 
-    const message = await fetch(`https://discord.com/api/v10/webhooks/${process.env.APP_ID}/${body.token}`, { method: "POST", body: data });
-    console.log(`Status ${message.status}, Body ${await message.text()}`);
-    
-    return { type: InteractionResponseType.ChannelMessageWithSource, data: message };
+    const res = await fetch(`https://discord.com/api/v10/webhooks/${process.env.APP_ID}/${body.token}/callback`, { method: "POST", body: data });
+    console.log(`Status ${res.status}, Body ${await res.text()}`);
+
+    return {};
 }
