@@ -24,7 +24,7 @@ export default async function nov2026(body)
                 file:
                 {
                     url: "attachment://report.md",
-                    content_type: "text/plain"
+                    content_type: "text/markdown"
                 }
             }],
             attachments:
