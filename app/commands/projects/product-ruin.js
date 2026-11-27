@@ -6,31 +6,9 @@ import
 } from "discord-api-types/v10";
 import trim_lines_start from "../../trim-line-start.js";
 
-export default function undertem(body)
+export default function product_ruin(body)
 {
-    const image_url = "https://newhome-studios-bot.vercel.app/assets/images/undertem";
-    const ruins_media =
-    {
-        media:
-        {
-            url: `${image_url}/ruins.png`,
-            width: 1280,
-            height: 720,
-            content_type: "image/png"
-        },
-        description: "Ruins promo art"
-    };
-    const funddertem_media =
-    {
-        media:
-        {
-            url: `${image_url}/funddertem.png`,
-            width: 1240,
-            height: 1240,
-            content_type: "image/png",
-        },
-        description: "Funddertem promo art"
-    };
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/product-ruin";
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -42,27 +20,18 @@ export default function undertem(body)
                 type: ComponentType.Container,
                 accent_color: 0xFFFFFF,
                 components:
-                [
-                    {
-                        type: ComponentType.TextDisplay,
-                        content: trim_lines_start
-                        (`
-                            # Undertem
-                            ## IN PROGRESS
-                            Soundcloud: https://soundcloud.com/mediaocre
-                            Gamejolt: https://gamejolt.com/games/undertem/1059876
-                            Youtube: https://www.youtube.com/channel/UCfIU7VrbukxsHEFDUFtKiEA
-                            **Funddertem (available to play)**: https://keepchatting.itch.io/funddertem
+                [{
+                    type: ComponentType.TextDisplay,
+                    content: trim_lines_start
+                    (`
+                        # Product Ruin
+                        ## IN PROGRESS
+                        There are no socials.
 
-                            An AU that takes place when Frisk fell down 100 years later than they should have.
-                            The Temmies revolted against the rest of monsterkind and set up a dictatorship.
-                        `)
-                    },
-                    {
-                        type: ComponentType.MediaGallery,
-                        items: [ruins_media, funddertem_media]
-                    }
-                ]
+                        An AU where Alphys is instated as Queen of the Underground after Flowey absorbed Asgore's soul.
+                        It led to a civil war occuring between the Royal Guards and the robotic police force.
+                    `)
+                }]
             }]
         }
     };

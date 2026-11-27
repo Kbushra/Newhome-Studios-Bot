@@ -6,18 +6,18 @@ import
 } from "discord-api-types/v10";
 import trim_lines_start from "../../trim-line-start.js";
 
-export default function undertem(body)
+export default function lacrimosa(body)
 {
-    const image_url = "https://newhome-studios-bot.vercel.app/assets/images/undertem";
-    const ruins_media =
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/lacrimosa";
+    const promo_media =
     {
-        media: { url: `${image_url}/ruins.png` },
-        description: "Ruins promo art"
+        media: { url: `${url}/promo.png` },
+        description: "Promo art"
     };
-    const funddertem_media =
+    const attack_media =
     {
-        media: { url: `${image_url}/funddertem.png` },
-        description: "Funddertem promo art"
+        media: { url: `${url}/attack.gif` },
+        description: "Sans attack animation"
     };
 
     return {
@@ -45,7 +45,7 @@ export default function undertem(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [ruins_media, funddertem_media]
+                        items: [promo_media, attack_media]
                     }
                 ]
             }]

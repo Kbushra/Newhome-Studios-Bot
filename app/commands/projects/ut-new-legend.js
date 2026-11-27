@@ -8,28 +8,16 @@ import trim_lines_start from "../../trim-line-start.js";
 
 export default function undertem(body)
 {
-    const image_url = "https://newhome-studios-bot.vercel.app/assets/images/undertem";
-    const ruins_media =
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ut-new-legend";
+    const banner_media =
     {
-        media:
-        {
-            url: `${image_url}/ruins.png`,
-            width: 1280,
-            height: 720,
-            content_type: "image/png"
-        },
-        description: "Ruins promo art"
+        media: { url: `${url}/banner.png` },
+        description: "Banner art"
     };
-    const funddertem_media =
+    const toaster_media =
     {
-        media:
-        {
-            url: `${image_url}/funddertem.png`,
-            width: 1240,
-            height: 1240,
-            content_type: "image/png",
-        },
-        description: "Funddertem promo art"
+        media: { url: `${url}/toaster.png` },
+        description: "Team Toaster"
     };
 
     return {
@@ -47,20 +35,16 @@ export default function undertem(body)
                         type: ComponentType.TextDisplay,
                         content: trim_lines_start
                         (`
-                            # Undertem
+                            # Undertale New Legend
                             ## IN PROGRESS
-                            Soundcloud: https://soundcloud.com/mediaocre
-                            Gamejolt: https://gamejolt.com/games/undertem/1059876
-                            Youtube: https://www.youtube.com/channel/UCfIU7VrbukxsHEFDUFtKiEA
-                            **Funddertem (available to play)**: https://keepchatting.itch.io/funddertem
+                            Gamejolt: <https://gamejolt.com/games/NEWLEGEND/922944>
 
-                            An AU that takes place when Frisk fell down 100 years later than they should have.
-                            The Temmies revolted against the rest of monsterkind and set up a dictatorship.
+                            Follows the story of a new fallen child, as they meet different monsters (some you may recognise from Deltarune) and explore new areas!
                         `)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [ruins_media, funddertem_media]
+                        items: [banner_media, toaster_media]
                     }
                 ]
             }]

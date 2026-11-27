@@ -6,12 +6,12 @@ import
 } from "discord-api-types/v10";
 import trim_lines_start from "../../trim-line-start.js";
 
-export default function undertem(body)
+export default function key_to_patience(body)
 {
-    const image_url = "https://newhome-studios-bot.vercel.app/assets/images/undertem";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ktp";
     const entrance_media =
     {
-        media: { url: `${image_url}/entrance.png` },
+        media: { url: `${url}/entrance.png` },
         description: "New area entrance"
     };
 

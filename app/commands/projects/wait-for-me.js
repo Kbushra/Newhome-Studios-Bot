@@ -6,30 +6,18 @@ import
 } from "discord-api-types/v10";
 import trim_lines_start from "../../trim-line-start.js";
 
-export default function undertem(body)
+export default function wait_for_me(body)
 {
-    const image_url = "https://newhome-studios-bot.vercel.app/assets/images/undertem";
-    const ruins_media =
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/wait-for-me";
+    const day_media =
     {
-        media:
-        {
-            url: `${image_url}/ruins.png`,
-            width: 1280,
-            height: 720,
-            content_type: "image/png"
-        },
-        description: "Ruins promo art"
+        media: { url: `${url}/day.png` },
+        description: "Day character sheet"
     };
-    const funddertem_media =
+    const peep_media =
     {
-        media:
-        {
-            url: `${image_url}/funddertem.png`,
-            width: 1240,
-            height: 1240,
-            content_type: "image/png",
-        },
-        description: "Funddertem promo art"
+        media: { url: `${url}/peep.png` },
+        description: "Peep promo art"
     };
 
     return {
@@ -47,20 +35,19 @@ export default function undertem(body)
                         type: ComponentType.TextDisplay,
                         content: trim_lines_start
                         (`
-                            # Undertem
+                            # Wait for Me
                             ## IN PROGRESS
-                            Soundcloud: https://soundcloud.com/mediaocre
-                            Gamejolt: https://gamejolt.com/games/undertem/1059876
-                            Youtube: https://www.youtube.com/channel/UCfIU7VrbukxsHEFDUFtKiEA
-                            **Funddertem (available to play)**: https://keepchatting.itch.io/funddertem
+                            Gamejolt: <https://gamejolt.com/games/ut_wait_for_me/1074458>
+                            Youtube: <https://www.youtube.com/@UNDERTALEwaitforme>
+                            Server: <https://discord.gg/kFaxsPW76U>
 
-                            An AU that takes place when Frisk fell down 100 years later than they should have.
-                            The Temmies revolted against the rest of monsterkind and set up a dictatorship.
+                            A patience soul take where you follow Day and their companions as they get lost from the Ruins.
+                            Day embarks on an adventure to be able to live with Toriel again.
                         `)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [ruins_media, funddertem_media]
+                        items: [day_media, peep_media]
                     }
                 ]
             }]

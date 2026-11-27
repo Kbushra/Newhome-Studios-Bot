@@ -11,24 +11,12 @@ export default function undertem(body)
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/undertem";
     const ruins_media =
     {
-        media:
-        {
-            url: `${url}/ruins.png`,
-            width: 1280,
-            height: 720,
-            content_type: "image/png"
-        },
+        media: { url: `${url}/ruins.png` },
         description: "Ruins promo art"
     };
     const funddertem_media =
     {
-        media:
-        {
-            url: `${url}/funddertem.png`,
-            width: 1240,
-            height: 1240,
-            content_type: "image/png",
-        },
+        media: { url: `${url}/funddertem.png` },
         description: "Funddertem promo art"
     };
 

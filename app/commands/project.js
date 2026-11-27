@@ -7,6 +7,9 @@ import
     InteractionType
 } from "discord-api-types/v10";
 
+import herald_of_giygas from "./projects/herald-of-giygas.js";
+import ut_alternate from "./projects/ut-alternate.js";
+
 import beyonddream from "./projects/beyonddream.js";
 import ch6_remedy from "./projects/ch6-remedy.js";
 import drp_legend from "./projects/drp-legend.js";
@@ -14,12 +17,32 @@ import dusttale from "./projects/dusttale.js";
 import floweytale from "./projects/floweytale.js";
 import fnaf_uts from "./projects/fnaf-uts.js";
 import fountaintale from "./projects/fountaintale.js";
+import ktp from "./projects/ktp.js";
+import lacrimosa from "./projects/lacrimosa.js";
+import poltergeist from "./projects/poltergeist.js";
+import product_ruin from "./projects/product-ruin.js";
+import project_noir from "./projects/project-noir.js";
+import rb_storyshift from "./projects/rb-storyshift.js";
+import storyshift_overture from "./projects/storyshift-overture.js";
+import under_blue_skies from "./projects/under-blue-skies.js";
 import undertem from "./projects/undertem.js";
+import ut_fighing_spirit from "./projects/ut-fighting-spirit.js";
+import ut_fractured from "./projects/ut-fractured.js";
+import ut_new_legend from "./projects/ut-new-legend.js";
+import ut_purple from "./projects/ut-purple.js";
+import wait_for_me from "./projects/wait-for-me.js";
+
+import dr_uzumaki from "./projects/dr-uzumaki.js";
+import unizones_distrust from "./projects/unizones-distrust.js";
+import ut_plus from "./projects/ut-plus.js";
 
 import trim_lines_start from "../trim-line-start.js";
 
 const PROJECTS =
 {
+    HERALD_OF_GIYGAS: "herald_of_giygas",
+    UT_ALTERNATE: "undertale_alternate",
+
     RB_STORYSHIFT: "rb_storyshift",
     FLOWEYTALE: "floweytale",
     FOUNTAINTALE: "fountaintale",
@@ -40,7 +63,11 @@ const PROJECTS =
     UNDER_BLUE_SKIES: "under_blue_skies",
     BEYONDDREAM: "beyonddream",
     WAIT_FOR_ME: "wait_for_me",
-    UT_PURPLE: "ut_purple"
+    UT_PURPLE: "ut_purple",
+
+    DR_UZUMAKI: "deltarune_uzumaki",
+    UT_PLUS: "undertale_plus",
+    UNIZONES_DISTRUST: "unizones_distrust"
 };
 
 function list_data(category)
@@ -160,6 +187,9 @@ export function project_action(body)
 
     switch (subcommand_data.options[0].value)
     {
+        case PROJECTS.HERALD_OF_GIYGAS: return herald_of_giygas(body);
+        case PROJECTS.UT_ALTERNATE: return ut_alternate(body);
+
         case PROJECTS.BEYONDDREAM: return beyonddream(body);
         case PROJECTS.CH6_REMEDY: return ch6_remedy(body);
         case PROJECTS.DRP_LEGEND: return drp_legend(body);
@@ -167,7 +197,24 @@ export function project_action(body)
         case PROJECTS.FLOWEYTALE: return floweytale(body);
         case PROJECTS.FNAF_UTS: return fnaf_uts(body);
         case PROJECTS.FOUNTAINTALE: return fountaintale(body);
+        case PROJECTS.KTP: return ktp(body);
+        case PROJECTS.LACRIMOSA: return lacrimosa(body);
+        case PROJECTS.POLTERGEIST: return poltergeist(body);
+        case PROJECTS.PRODUCT_RUIN: return product_ruin(body);
+        case PROJECTS.PROJECT_NOIR: return project_noir(body);
+        case PROJECTS.RB_STORYSHIFT: return rb_storyshift(body);
+        case PROJECTS.STORYSHIFT_OVERTURE: return storyshift_overture(body);
+        case PROJECTS.UNDER_BLUE_SKIES: return under_blue_skies(body);
         case PROJECTS.UNDERTEM: return undertem(body);
+        case PROJECTS.UT_FIGHTING_SPIRIT: return ut_fighing_spirit(body);
+        case PROJECTS.UT_FRACTURED: return ut_fractured(body);
+        case PROJECTS.UT_NEW_LEGEND: return ut_new_legend(body);
+        case PROJECTS.UT_PURPLE: return ut_purple(body);
+        case PROJECTS.WAIT_FOR_ME: return wait_for_me(body);
+
+        case PROJECTS.DR_UZUMAKI: return dr_uzumaki(body);
+        case PROJECTS.UNIZONES_DISTRUST: return unizones_distrust(body);
+        case PROJECTS.UT_PLUS: return ut_plus(body);
     }
 
     return {
@@ -202,6 +249,17 @@ export const project_command =
                 choices:
                 [
                     {
+                        name: "Herald of Giygas",
+                        value: PROJECTS.HERALD_OF_GIYGAS
+                    },
+                    {
+                        name: "Undertale Alternate",
+                        value: PROJECTS.UT_ALTERNATE
+                    },
+
+                    /////////////////////////////////
+
+                    {
                         name: "Beyonddream",
                         value: PROJECTS.BEYONDDREAM
                     },
@@ -218,6 +276,10 @@ export const project_command =
                         value: PROJECTS.DUSTTALE
                     },
                     {
+                        name: "Floweytale",
+                        value: PROJECTS.FLOWEYTALE
+                    },
+                    {
                         name: "FNAF: Under the Stage",
                         value: PROJECTS.FNAF_UTS
                     },
@@ -226,12 +288,75 @@ export const project_command =
                         value: PROJECTS.FOUNTAINTALE
                     },
                     {
-                        name: "Floweytale",
-                        value: PROJECTS.FLOWEYTALE
+                        name: "Key to Patience",
+                        value: PROJECTS.KTP
+                    },
+                    {
+                        name: "Lacrimosa",
+                        value: PROJECTS.LACRIMOSA
+                    },
+                    {
+                        name: "Poltergeist",
+                        value: PROJECTS.POLTERGEIST
+                    },
+                    {
+                        name: "Product Ruin",
+                        value: PROJECTS.PRODUCT_RUIN
+                    },
+                    {
+                        name: "Project Noir",
+                        value: PROJECTS.PROJECT_NOIR
+                    },
+                    {
+                        name: "RB! Storyshift",
+                        value: PROJECTS.RB_STORYSHIFT
+                    },
+                    {
+                        name: "Storyshift Overture",
+                        value: PROJECTS.STORYSHIFT_OVERTURE
+                    },
+                    {
+                        name: "Under Blue Skies",
+                        value: PROJECTS.UNDER_BLUE_SKIES
                     },
                     {
                         name: "Undertem",
                         value: PROJECTS.UNDERTEM
+                    },
+                    {
+                        name: "Undertale Fighting Spirit",
+                        value: PROJECTS.UT_FIGHTING_SPIRIT
+                    },
+                    {
+                        name: "Undertale Fractured",
+                        value: PROJECTS.UT_FRACTURED
+                    },
+                    {
+                        name: "Undertale New Legend",
+                        value: PROJECTS.UT_NEW_LEGEND
+                    },
+                    {
+                        name: "Undertale Purple",
+                        value: PROJECTS.UT_PURPLE
+                    },
+                    {
+                        name: "Wait for Me",
+                        value: PROJECTS.WAIT_FOR_ME
+                    },
+
+                    /////////////////////////////////
+                    
+                    {
+                        name: "Deltarune Uzumaki",
+                        value: PROJECTS.DR_UZUMAKI
+                    },
+                    {
+                        name: "Unizone's Distrust",
+                        value: PROJECTS.UNIZONES_DISTRUST
+                    },
+                    {
+                        name: "Undertale Plus",
+                        value: PROJECTS.UT_PLUS
                     }
                 ]
             }]
