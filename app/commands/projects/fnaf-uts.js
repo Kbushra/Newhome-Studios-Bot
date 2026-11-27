@@ -11,24 +11,12 @@ export default function fnaf_uts(body)
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/fnaf-uts";
     const banner_media =
     {
-        media:
-        {
-            url: `${url}/banner.webp`,
-            width: 1280,
-            height: 320,
-            content_type: "image/webp"
-        },
+        media: { url: `${url}/banner.webp` },
         description: "Banner art"
     };
     const concept_media =
     {
-        media:
-        {
-            url: `${url}/concept.png`,
-            width: 872,
-            height: 606,
-            content_type: "image/png"
-        },
+        media: { url: `${url}/concept.png` },
         description: "Animatronic concept art"
     };
 

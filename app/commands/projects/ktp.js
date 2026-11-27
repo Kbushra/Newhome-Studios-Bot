@@ -11,13 +11,7 @@ export default function undertem(body)
     const image_url = "https://newhome-studios-bot.vercel.app/assets/images/undertem";
     const entrance_media =
     {
-        media:
-        {
-            url: `${image_url}/entrance.png`,
-            width: 631,
-            height: 477,
-            content_type: "image/png"
-        },
+        media: { url: `${image_url}/entrance.png` },
         description: "New area entrance"
     };
 

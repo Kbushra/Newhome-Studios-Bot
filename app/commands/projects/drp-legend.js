@@ -11,24 +11,12 @@ export default function drp_legend(body)
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/drp-legend";
     const flowery_media =
     {
-        media:
-        {
-            url: `${url}/flowery.webp`,
-            width: 1536,
-            height: 894,
-            content_type: "image/webp"
-        },
+        media: { url: `${url}/flowery.webp` },
         description: "Flowery!"
     };
     const shadowguy_media =
     {
-        media:
-        {
-            url: `${url}/shadowguy.webp`,
-            width: 955,
-            height: 642,
-            content_type: "image/webp",
-        },
+        media: { url: `${url}/shadowguy.webp` },
         description: "Shadowguy quizzes itself..."
     };
 

@@ -21,11 +21,7 @@ export default async function nov2026(body)
             components:
             [{
                 type: ComponentType.File,
-                file:
-                {
-                    url: "attachment://report.md",
-                    content_type: "text/markdown"
-                }
+                file: { url: "attachment://report.md" }
             }],
             attachments:
             [{

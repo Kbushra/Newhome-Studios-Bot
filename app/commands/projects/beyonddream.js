@@ -11,24 +11,12 @@ export default function beyonddream(body)
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/beyonddream";
     const banner_media =
     {
-        media:
-        {
-            url: `${url}/banner.png`,
-            width: 2880,
-            height: 2160,
-            content_type: "image/png"
-        },
+        media: { url: `${url}/banner.png` },
         description: "Banner art"
     };
     const cities_media =
     {
-        media:
-        {
-            url: `${url}/cities.png`,
-            width: 1257,
-            height: 809,
-            content_type: "image/png"
-        },
+        media: { url: `${url}/cities.png` },
         description: "Cities concept art"
     };
 

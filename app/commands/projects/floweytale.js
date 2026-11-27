@@ -11,24 +11,12 @@ export default function floweytale(body)
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/floweytale";
     const promo_media =
     {
-        media:
-        {
-            url: `${url}/promo.webp`,
-            width: 1346,
-            height: 2430,
-            content_type: "image/webp"
-        },
+        media: { url: `${url}/promo.webp` },
         description: "Newsletter promo art"
     };
     const poster_media =
     {
-        media:
-        {
-            url: `${url}/poster.webp`,
-            width: 2786,
-            height: 5080,
-            content_type: "image/webp",
-        },
+        media: { url: `${url}/poster.webp` },
         description: "Poster art"
     };
 

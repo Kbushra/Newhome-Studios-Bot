@@ -11,13 +11,7 @@ export default function ch6_remedy(body)
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/ch6-remedy";
     const rooms_media =
     {
-        media:
-        {
-            url: `${url}/rooms.png`,
-            width: 1280,
-            height: 960,
-            content_type: "image/png"
-        },
+        media: { url: `${url}/rooms.png` },
         description: "Rooms concept art"
     };
 

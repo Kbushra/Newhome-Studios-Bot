@@ -11,24 +11,12 @@ export default function fountaintale(body)
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/fountaintale";
     const chars_media =
     {
-        media:
-        {
-            url: `${url}/chars.png`,
-            width: 2198,
-            height: 1351,
-            content_type: "image/png"
-        },
+        media: { url: `${url}/chars.png` },
         description: "Character art"
     };
     const stella_media =
     {
-        media:
-        {
-            url: `${url}/stella.png`,
-            width: 650,
-            height: 650,
-            content_type: "image/png",
-        },
+        media: { url: `${url}/stella.png` },
         description: "Stella art"
     };
 

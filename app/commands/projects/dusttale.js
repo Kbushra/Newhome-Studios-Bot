@@ -11,24 +11,12 @@ export default function dusttale(body)
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/dusttale";
     const banner_media =
     {
-        media:
-        {
-            url: `${url}/banner.webp`,
-            width: 700,
-            height: 175,
-            content_type: "image/webp"
-        },
+        media: { url: `${url}/banner.webp` },
         description: "Banner art"
     };
     const promo_media =
     {
-        media:
-        {
-            url: `${url}/promo.webp`,
-            width: 700,
-            height: 394,
-            content_type: "image/webp",
-        },
+        media: { url: `${url}/promo.webp` },
         description: "Promo art"
     };
 
