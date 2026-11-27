@@ -7,7 +7,6 @@ import
 
 import path from "path";
 import express from  "express";
-import { FormDataEncoder } from "form-data-encoder";
 import { configDotenv } from "dotenv";
 configDotenv();
 
@@ -34,14 +33,7 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
             case "faq": res.send(faq_action(req.body)); return;
             case "project": res.send(project_action(req.body)); return;
             case "jam": res.send(jam_action(req.body)); return;
-            case "report":
-                const data = report_action(req.body); console.log(data);
-                const encoder = new FormDataEncoder(data); console.log(encoder);
-                res.set(encoder.headers);
-                for await (const chunk of encoder.encode()) { res.write(chunk); }
-                console.log("done writing");
-                res.end();
-            return;
+            case "report": res.send(await report_action(req.body)); return;
             case "open-hires": res.send(open_hires_action(req.body)); return;
             case "open-roles": res.send(open_roles_action(req.body)); return;
         }

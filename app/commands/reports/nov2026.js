@@ -9,7 +9,7 @@ import path from "path";
 import { configDotenv } from "dotenv";
 configDotenv();
 
-export default function nov2026(body)
+export default async function nov2026(body)
 {
     let data = new FormData();
     data.append("payload_json", JSON.stringify
@@ -41,7 +41,5 @@ export default function nov2026(body)
     const report = fs.readFileSync(report_path, "utf8");
     data.append("files[0]", new Blob([report]), "report.md");
 
-    //fetch(`https://discord.com/api/v10/webhooks/${process.env.APP_ID}/${body.token}/messages/@original`, { method: "PATCH", body: data });
-    
-    return data;//{ type: InteractionResponseType.DeferredChannelMessageWithSource };
+    await fetch(`https://discord.com/api/v10/webhooks/${process.env.APP_ID}/${body.token}/messages/@original`, { method: "POST", body: data });
 }

@@ -11,11 +11,11 @@ const REPORTS =
     NOV2026: "nov2026"
 };
 
-export function report_action(body)
+export async function report_action(body)
 {
     switch (body.data.options[0].value)
     {
-        case REPORTS.NOV2026: return nov2026(body);
+        case REPORTS.NOV2026: await nov2026(body); return {};
     }
 
     return {
