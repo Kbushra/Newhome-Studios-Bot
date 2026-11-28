@@ -4,7 +4,9 @@ import
     ComponentType,
     InteractionResponseType,
     ApplicationCommandOptionType,
-    InteractionType
+    InteractionType,
+    ApplicationIntegrationType,
+    InteractionContextType
 } from "discord-api-types/v10";
 
 import herald_of_giygas from "./projects/complete/herald-of-giygas.js";
@@ -242,6 +244,8 @@ export const project_command =
 {
     name: "project",
     description: "View project commands.",
+    integration_types: [ApplicationIntegrationType.UserInstall, ApplicationIntegrationType.GuildInstall],
+    contexts: [InteractionContextType.BotDM, InteractionContextType.Guild, InteractionContextType.PrivateChannel],
     options:
     [
         {

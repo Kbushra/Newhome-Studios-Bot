@@ -1,7 +1,9 @@
 import
 {
     InteractionResponseType,
-    ApplicationCommandOptionType
+    ApplicationCommandOptionType,
+    ApplicationIntegrationType,
+    InteractionContextType
 } from "discord-api-types/v10";
 
 import nov2026 from "./reports/nov2026.js";
@@ -28,6 +30,8 @@ export const report_command =
 {
     name: "report",
     description: "View one of our monthly reports.",
+    integration_types: [ApplicationIntegrationType.UserInstall, ApplicationIntegrationType.GuildInstall],
+    contexts: [InteractionContextType.BotDM, InteractionContextType.Guild, InteractionContextType.PrivateChannel],
     options:
     [{
         type: ApplicationCommandOptionType.String,

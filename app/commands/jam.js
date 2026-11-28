@@ -1,7 +1,9 @@
 import
 {
     InteractionResponseType,
-    ApplicationCommandOptionType
+    ApplicationCommandOptionType,
+    ApplicationIntegrationType,
+    InteractionContextType
 } from "discord-api-types/v10";
 
 import autumn2026 from "./jams/autumn2026.js";
@@ -28,6 +30,8 @@ export const jam_command =
 {
     name: "jam",
     description: "Get some info about a jam that Newhome hosted.",
+    integration_types: [ApplicationIntegrationType.UserInstall, ApplicationIntegrationType.GuildInstall],
+    contexts: [InteractionContextType.BotDM, InteractionContextType.Guild, InteractionContextType.PrivateChannel],
     options:
     [{
         type: ApplicationCommandOptionType.String,

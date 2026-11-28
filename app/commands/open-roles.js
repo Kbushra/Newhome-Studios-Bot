@@ -2,7 +2,9 @@ import
 {
     MessageFlags,
     ComponentType,
-    InteractionResponseType
+    InteractionResponseType,
+    ApplicationIntegrationType,
+    InteractionContextType
 } from "discord-api-types/v10";
 import trim_lines_start from "../trim-line-start.js";
 
@@ -45,5 +47,7 @@ export function open_roles_action(body)
 export const open_roles_command =
 {
     name: "open-roles",
-    description: "Check what roles are open for NHS partnered projects."
+    description: "Check what roles are open for NHS partnered projects.",
+    integration_types: [ApplicationIntegrationType.UserInstall, ApplicationIntegrationType.GuildInstall],
+    contexts: [InteractionContextType.BotDM, InteractionContextType.Guild, InteractionContextType.PrivateChannel]
 };

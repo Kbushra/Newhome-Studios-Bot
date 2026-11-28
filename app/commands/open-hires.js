@@ -2,7 +2,9 @@ import
 {
     MessageFlags,
     ComponentType,
-    InteractionResponseType
+    InteractionResponseType,
+    ApplicationIntegrationType,
+    InteractionContextType
 } from "discord-api-types/v10";
 import trim_lines_start from "../trim-line-start.js";
 
@@ -48,5 +50,7 @@ export function open_hires_action(body)
 export const open_hires_command =
 {
     name: "open-hires",
-    description: "Check if NHS is doing any hiring currently."
+    description: "Check if NHS is doing any hiring currently.",
+    integration_types: [ApplicationIntegrationType.UserInstall, ApplicationIntegrationType.GuildInstall],
+    contexts: [InteractionContextType.BotDM, InteractionContextType.Guild, InteractionContextType.PrivateChannel]
 };
