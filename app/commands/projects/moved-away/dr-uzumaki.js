@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function dr_uzumaki(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/dr-uzumaki";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/moved-away/dr-uzumaki";
     const banner_media =
     {
         media: { url: `${url}/banner.webp` },

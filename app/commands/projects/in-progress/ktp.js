@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function key_to_patience(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ktp";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/ktp";
     const entrance_media =
     {
         media: { url: `${url}/entrance.png` },

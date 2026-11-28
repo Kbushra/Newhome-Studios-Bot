@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function herald_of_giygas(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/herald-of-giygas";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/complete/herald-of-giygas";
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,

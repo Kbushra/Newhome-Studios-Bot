@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function undertem(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/undertem";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/undertem";
     const ruins_media =
     {
         media: { url: `${url}/ruins.png` },

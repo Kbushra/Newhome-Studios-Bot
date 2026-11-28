@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function ut_alternate(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ut-alternate";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/complete/ut-alternate";
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,

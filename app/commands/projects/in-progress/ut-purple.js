@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function ut_purple(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ut-purple";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/ut-purple";
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,

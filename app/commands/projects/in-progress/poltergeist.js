@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function poltergeist(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/poltergeist";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/poltergeist";
     const chara_media =
     {
         media: { url: `${url}/chara.jpg` },

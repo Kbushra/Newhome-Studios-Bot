@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function wait_for_me(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/wait-for-me";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/wait-for-me";
     const day_media =
     {
         media: { url: `${url}/day.png` },

@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function unizones_distrust(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/unizones-distrust";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/moved-away/unizones-distrust";
     const banner_media =
     {
         media: { url: `${url}/banner.webp` },

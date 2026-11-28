@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function drp_legend(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/drp-legend";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/drp-legend";
     const flowery_media =
     {
         media: { url: `${url}/flowery.webp` },

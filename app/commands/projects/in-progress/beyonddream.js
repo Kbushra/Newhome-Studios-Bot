@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function beyonddream(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/beyonddream";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/beyonddream";
     const banner_media =
     {
         media: { url: `${url}/banner.png` },

@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function project_noir(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/project-noir";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/project-noir";
     const beast_media =
     {
         media: { url: `${url}/beast.png` },

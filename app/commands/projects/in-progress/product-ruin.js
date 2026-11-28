@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function product_ruin(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/product-ruin";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/product-ruin";
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,

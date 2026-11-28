@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function ut_plus(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ut-plus";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/moved-away/ut-plus";
     const icon_media =
     {
         media: { url: `${url}/icon.png` },

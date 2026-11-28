@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function undertem(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ut-new-legend";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/ut-new-legend";
     const banner_media =
     {
         media: { url: `${url}/banner.png` },

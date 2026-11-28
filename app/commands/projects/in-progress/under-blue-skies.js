@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function under_blue_skies(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/under-blue-skies";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/under-blue-skies";
     const promo_media =
     {
         media: { url: `${url}/promo.png` },

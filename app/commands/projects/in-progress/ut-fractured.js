@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function ut_fractured(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ut-fractured";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/ut-fractured";
     const battle_media =
     {
         media: { url: `${url}/battle.mp4` },

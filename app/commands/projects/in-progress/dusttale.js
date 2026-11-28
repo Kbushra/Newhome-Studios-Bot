@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function dusttale(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/dusttale";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/dusttale";
     const banner_media =
     {
         media: { url: `${url}/banner.webp` },

@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function fountaintale(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/fountaintale";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/fountaintale";
     const chars_media =
     {
         media: { url: `${url}/chars.png` },

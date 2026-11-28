@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function lacrimosa(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/lacrimosa";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/lacrimosa";
     const promo_media =
     {
         media: { url: `${url}/promo.png` },

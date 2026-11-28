@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function fnaf_uts(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/fnaf-uts";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/fnaf-uts";
     const banner_media =
     {
         media: { url: `${url}/banner.webp` },

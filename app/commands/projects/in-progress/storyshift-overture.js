@@ -8,7 +8,7 @@ import trim_lines_start from "../../../trim-line-start.js";
 
 export default function storyshift_overture(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/storyshift-overture";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/storyshift-overture";
     const save_media =
     {
         media: { url: `${url}/save.png` },
