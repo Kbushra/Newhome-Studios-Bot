@@ -4,20 +4,20 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
-import trim_lines_start from "../../trim-line-start.js";
+import trim_lines_start from "../../../trim-line-start.js";
 
-export default function beyonddream(body)
+export default function undertem(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/beyonddream";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ut-new-legend";
     const banner_media =
     {
         media: { url: `${url}/banner.png` },
         description: "Banner art"
     };
-    const cities_media =
+    const toaster_media =
     {
-        media: { url: `${url}/cities.png` },
-        description: "Cities concept art"
+        media: { url: `${url}/toaster.png` },
+        description: "Team Toaster"
     };
 
     return {
@@ -35,17 +35,16 @@ export default function beyonddream(body)
                         type: ComponentType.TextDisplay,
                         content: trim_lines_start
                         (`
-                            # Beyonddream
+                            # Undertale New Legend
                             ## IN PROGRESS
-                            Gamejolt: <https://gamejolt.com/games/underswap/1021387>
-                            Soundcloud: <https://soundcloud.com/beyonddream>
-                            
-                            An AU where monsterkind banished humanity underground, and you must try and free humans.
+                            Gamejolt: <https://gamejolt.com/games/NEWLEGEND/922944>
+
+                            Follows the story of a new fallen child, as they meet different monsters (some you may recognise from Deltarune) and explore new areas!
                         `)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [banner_media, cities_media]
+                        items: [banner_media, toaster_media]
                     }
                 ]
             }]

@@ -4,20 +4,20 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
-import trim_lines_start from "../../trim-line-start.js";
+import trim_lines_start from "../../../trim-line-start.js";
 
-export default function undertem(body)
+export default function dusttale(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ut-new-legend";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/dusttale";
     const banner_media =
     {
-        media: { url: `${url}/banner.png` },
+        media: { url: `${url}/banner.webp` },
         description: "Banner art"
     };
-    const toaster_media =
+    const promo_media =
     {
-        media: { url: `${url}/toaster.png` },
-        description: "Team Toaster"
+        media: { url: `${url}/promo.webp` },
+        description: "Promo art"
     };
 
     return {
@@ -35,16 +35,19 @@ export default function undertem(body)
                         type: ComponentType.TextDisplay,
                         content: trim_lines_start
                         (`
-                            # Undertale New Legend
+                            # Dusttale
                             ## IN PROGRESS
-                            Gamejolt: <https://gamejolt.com/games/NEWLEGEND/922944>
+                            Gamejolt: <https://gamejolt.com/games/dusttale/1010185>
+                            Soundcloud: <https://soundcloud.com/dusttaled>
+                            Youtube: <https://www.youtube.com/@%EB%8D%94%EC%8A%A4%ED%8A%B8%ED%85%8C%EC%9D%BC>
+                            Twitter: <https://x.com/C0RESYNC>
 
-                            Follows the story of a new fallen child, as they meet different monsters (some you may recognise from Deltarune) and explore new areas!
+                            The semi-official Dusttale (one of the og creators participate in it).
                         `)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [banner_media, toaster_media]
+                        items: [banner_media, promo_media]
                     }
                 ]
             }]

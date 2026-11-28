@@ -4,11 +4,11 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
-import trim_lines_start from "../../trim-line-start.js";
+import trim_lines_start from "../../../trim-line-start.js";
 
-export default function ut_purple(body)
+export default function herald_of_giygas(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ut-purple";
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/herald-of-giygas";
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -24,10 +24,12 @@ export default function ut_purple(body)
                     type: ComponentType.TextDisplay,
                     content: trim_lines_start
                     (`
-                        # Undertale Purple
-                        Youtube: <https://www.youtube.com/watch?v=n1ZNtC7_RYM&list=PLXUb8eu-CE0QWQp6b1jD0xzEEZlzpmjIU>
-
-                        A perseverance soul take where Audrey must gather info about monsterkind to bring back to the surface and judge how morally 'good' they are.
+                        # Herald of Giygas
+                        ## COMPLETE
+                        Soundcloud: <https://soundcloud.com/undertaleheraldofgiygas>
+                        
+                        A soundtrack themed around how the power of saving messes with porky's time manipulation abilities.
+                        They start to bring the two worlds together closer than ever before...
                     `)
                 }]
             }]

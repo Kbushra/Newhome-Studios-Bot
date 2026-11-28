@@ -4,15 +4,15 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
-import trim_lines_start from "../../trim-line-start.js";
+import trim_lines_start from "../../../trim-line-start.js";
 
-export default function ch6_remedy(body)
+export default function under_blue_skies(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ch6-remedy";
-    const rooms_media =
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/under-blue-skies";
+    const promo_media =
     {
-        media: { url: `${url}/rooms.png` },
-        description: "Rooms concept art"
+        media: { url: `${url}/promo.png` },
+        description: "Promo art"
     };
 
     return {
@@ -30,18 +30,17 @@ export default function ch6_remedy(body)
                         type: ComponentType.TextDisplay,
                         content: trim_lines_start
                         (`
-                            # Deltarune Chapter 6: Remedy
+                            # Under Blue Skies
                             ## IN PROGRESS
-                            Soundcloud: <https://soundcloud.com/6remedy>
-                            Youtube: <https://www.youtube.com/channel/UC1Jqa30LAOtCMf1XdHB1BGw>
+                            Gamejolt: <https://gamejolt.com/games/underblueskies/1116187>
+                            Bluesky (just realised how ironic this is): <https://bsky.app/profile/under-blue-skies.bsky.social>
 
-                            An AU where Chapter 6 of Deltarune takes place in the Hospital.
-                            (...or is it an AU? Since we don't really know what will actually happen in chapter 6...)  
+                            A patience soul take following Lulu where you can never fight!
                         `)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [rooms_media]
+                        items: [promo_media]
                     }
                 ]
             }]

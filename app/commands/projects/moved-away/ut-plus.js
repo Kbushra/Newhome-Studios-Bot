@@ -4,7 +4,7 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
-import trim_lines_start from "../../trim-line-start.js";
+import trim_lines_start from "../../../trim-line-start.js";
 
 export default function ut_plus(body)
 {
@@ -36,7 +36,7 @@ export default function ut_plus(body)
                         content: trim_lines_start
                         (`
                             # Undertale Plus
-                            ## MOVED AWAY (left NHS mid-development)
+                            ## MOVED AWAY
                             Gamejolt: <https://gamejolt.com/games/undertaleplus/895064>
                             Website: <https://undertaleplus.com>
                             Twitter: <https://x.com/UndertalePlus>

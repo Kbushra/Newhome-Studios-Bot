@@ -4,15 +4,20 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
-import trim_lines_start from "../../trim-line-start.js";
+import trim_lines_start from "../../../trim-line-start.js";
 
-export default function ut_fighting_spirit(body)
+export default function ut_fractured(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ut-fighting-spirit";
-    const promo_media =
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ut-fractured";
+    const battle_media =
     {
-        media: { url: `${url}/promo.png` },
-        description: "Promo art"
+        media: { url: `${url}/battle.mp4` },
+        description: "Battle showcase"
+    };
+    const entrance_media =
+    {
+        media: { url: `${url}/entrance.mp4` },
+        description: "Entrance showcase"
     };
 
     return {
@@ -30,16 +35,16 @@ export default function ut_fighting_spirit(body)
                         type: ComponentType.TextDisplay,
                         content: trim_lines_start
                         (`
-                            # Undertale Fighting Spirit
+                            # Undertale Fractured
                             ## IN PROGRESS
-                            Gamejolt: <https://gamejolt.com/games/UNDERTALEfs/967357>
+                            Gamejolt: <https://gamejolt.com/games/UndertaleFractured/933804>
 
-                            A bravery soul take following Harry through new areas.
+                            A sequel AU following the Queen Toriel Neutral Route, where Undyne overthrows the Queen, and a new human falls down.
                         `)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [promo_media]
+                        items: [entrance_media, battle_media]
                     }
                 ]
             }]

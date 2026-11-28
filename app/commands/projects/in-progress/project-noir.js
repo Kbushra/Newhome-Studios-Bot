@@ -4,15 +4,15 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
-import trim_lines_start from "../../trim-line-start.js";
+import trim_lines_start from "../../../trim-line-start.js";
 
-export default function under_blue_skies(body)
+export default function project_noir(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/under-blue-skies";
-    const promo_media =
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/project-noir";
+    const beast_media =
     {
-        media: { url: `${url}/promo.png` },
-        description: "Promo art"
+        media: { url: `${url}/beast.png` },
+        description: "Beast art"
     };
 
     return {
@@ -30,17 +30,17 @@ export default function under_blue_skies(body)
                         type: ComponentType.TextDisplay,
                         content: trim_lines_start
                         (`
-                            # Under Blue Skies
+                            # Project Noir
                             ## IN PROGRESS
-                            Gamejolt: <https://gamejolt.com/games/underblueskies/1116187>
-                            Bluesky (just realised how ironic this is): <https://bsky.app/profile/under-blue-skies.bsky.social>
+                            Twitter: <https://x.com/Hectordudeman>
 
-                            A patience soul take following Lulu where you can never fight!
+                            A completely original animation made as a fangame for Undertale & Nier, using Mortis Ghost's OFF as an inspiration for art.
+                            You play as a Lost Soul navigating a mirror dimension.
                         `)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [promo_media]
+                        items: [beast_media]
                     }
                 ]
             }]

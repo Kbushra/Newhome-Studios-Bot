@@ -4,20 +4,20 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
-import trim_lines_start from "../../trim-line-start.js";
+import trim_lines_start from "../../../trim-line-start.js";
 
-export default function ut_fractured(body)
+export default function fountaintale(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ut-fractured";
-    const battle_media =
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/fountaintale";
+    const chars_media =
     {
-        media: { url: `${url}/battle.mp4` },
-        description: "Battle showcase"
+        media: { url: `${url}/chars.png` },
+        description: "Character art"
     };
-    const entrance_media =
+    const stella_media =
     {
-        media: { url: `${url}/entrance.mp4` },
-        description: "Entrance showcase"
+        media: { url: `${url}/stella.png` },
+        description: "Stella art"
     };
 
     return {
@@ -35,16 +35,16 @@ export default function ut_fractured(body)
                         type: ComponentType.TextDisplay,
                         content: trim_lines_start
                         (`
-                            # Undertale Fractured
+                            # Fountaintale
                             ## IN PROGRESS
-                            Gamejolt: <https://gamejolt.com/games/UndertaleFractured/933804>
+                            Socials are outdated, will be posted later.
 
-                            A sequel AU following the Queen Toriel Neutral Route, where Undyne overthrows the Queen, and a new human falls down.
+                            An Undertale sequel that incorporates Deltarune styled gameplay into it's unique worlds with new characters!
                         `)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [entrance_media, battle_media]
+                        items: [chars_media, stella_media]
                     }
                 ]
             }]

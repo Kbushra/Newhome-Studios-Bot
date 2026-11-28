@@ -4,20 +4,15 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
-import trim_lines_start from "../../trim-line-start.js";
+import trim_lines_start from "../../../trim-line-start.js";
 
-export default function fountaintale(body)
+export default function ut_fighting_spirit(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/fountaintale";
-    const chars_media =
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ut-fighting-spirit";
+    const promo_media =
     {
-        media: { url: `${url}/chars.png` },
-        description: "Character art"
-    };
-    const stella_media =
-    {
-        media: { url: `${url}/stella.png` },
-        description: "Stella art"
+        media: { url: `${url}/promo.png` },
+        description: "Promo art"
     };
 
     return {
@@ -35,16 +30,16 @@ export default function fountaintale(body)
                         type: ComponentType.TextDisplay,
                         content: trim_lines_start
                         (`
-                            # Fountaintale
+                            # Undertale Fighting Spirit
                             ## IN PROGRESS
-                            Socials are outdated, will be posted later.
+                            Gamejolt: <https://gamejolt.com/games/UNDERTALEfs/967357>
 
-                            An Undertale sequel that incorporates Deltarune styled gameplay into it's unique worlds with new characters!
+                            A bravery soul take following Harry through new areas.
                         `)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [chars_media, stella_media]
+                        items: [promo_media]
                     }
                 ]
             }]

@@ -4,20 +4,15 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
-import trim_lines_start from "../../trim-line-start.js";
+import trim_lines_start from "../../../trim-line-start.js";
 
-export default function lacrimosa(body)
+export default function ch6_remedy(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/lacrimosa";
-    const promo_media =
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/ch6-remedy";
+    const rooms_media =
     {
-        media: { url: `${url}/promo.png` },
-        description: "Promo art"
-    };
-    const attack_media =
-    {
-        media: { url: `${url}/attack.gif` },
-        description: "Sans attack animation"
+        media: { url: `${url}/rooms.png` },
+        description: "Rooms concept art"
     };
 
     return {
@@ -35,17 +30,18 @@ export default function lacrimosa(body)
                         type: ComponentType.TextDisplay,
                         content: trim_lines_start
                         (`
-                            # Lacrimosa
+                            # Deltarune Chapter 6: Remedy
                             ## IN PROGRESS
-                            Soundcloud: <https://soundcloud.com/your_funeral>
-                            Server: <https://discord.gg/GmCjyJhWW9>
+                            Soundcloud: <https://soundcloud.com/6remedy>
+                            Youtube: <https://www.youtube.com/channel/UC1Jqa30LAOtCMf1XdHB1BGw>
 
-                            A new Dusttale take, with amazing art and battle ui, as well as a TP mechanic.
+                            An AU where Chapter 6 of Deltarune takes place in the Hospital.
+                            (...or is it an AU? Since we don't really know what will actually happen in chapter 6...)  
                         `)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [promo_media, attack_media]
+                        items: [rooms_media]
                     }
                 ]
             }]

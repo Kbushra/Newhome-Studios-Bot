@@ -4,15 +4,20 @@ import
     ComponentType,
     InteractionResponseType
 } from "discord-api-types/v10";
-import trim_lines_start from "../../trim-line-start.js";
+import trim_lines_start from "../../../trim-line-start.js";
 
-export default function project_noir(body)
+export default function lacrimosa(body)
 {
-    const url = "https://newhome-studios-bot.vercel.app/assets/projects/project-noir";
-    const beast_media =
+    const url = "https://newhome-studios-bot.vercel.app/assets/projects/lacrimosa";
+    const promo_media =
     {
-        media: { url: `${url}/beast.png` },
-        description: "Beast art"
+        media: { url: `${url}/promo.png` },
+        description: "Promo art"
+    };
+    const attack_media =
+    {
+        media: { url: `${url}/attack.gif` },
+        description: "Sans attack animation"
     };
 
     return {
@@ -30,17 +35,17 @@ export default function project_noir(body)
                         type: ComponentType.TextDisplay,
                         content: trim_lines_start
                         (`
-                            # Project Noir
+                            # Lacrimosa
                             ## IN PROGRESS
-                            Twitter: <https://x.com/Hectordudeman>
+                            Soundcloud: <https://soundcloud.com/your_funeral>
+                            Server: <https://discord.gg/GmCjyJhWW9>
 
-                            A completely original animation made as a fangame for Undertale & Nier, using Mortis Ghost's OFF as an inspiration for art.
-                            You play as a Lost Soul navigating a mirror dimension.
+                            A new Dusttale take, with amazing art and battle ui, as well as a TP mechanic.
                         `)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [beast_media]
+                        items: [promo_media, attack_media]
                     }
                 ]
             }]
