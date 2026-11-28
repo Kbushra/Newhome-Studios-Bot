@@ -28,7 +28,7 @@ export default function under_blue_skies(body)
                             # Under Blue Skies
                             ## IN PROGRESS
                             Gamejolt: <https://gamejolt.com/games/underblueskies/1116187>
-                            Bluesky (just realised how ironic this is): <https://bsky.app/profile/under-blue-skies.bsky.social>
+                            Bluesky: <https://bsky.app/profile/under-blue-skies.bsky.social>
 
                             A patience soul take with only one route. Can you prove yourself patient when life demands it most?
                             Featuring a more character oriented story, with voice acted graphic novel scenes inspired by games Danganronpa and DDLC.

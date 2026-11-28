@@ -30,8 +30,8 @@ export default function lacrimosa(body)
                             Soundcloud: <https://soundcloud.com/your_funeral>
                             Server: <https://discord.gg/GmCjyJhWW9>
 
-                            Lacrimosa is a DUSTTALE take, featuring a completely altered plotline and visual storytelling style.
-                            With completely refurbished UI, custom magic system, and a demo on the way
+                            A DUSTTALE take, featuring a completely altered plotline and visual storytelling style.
+                            It comes with completely refurbished UI, custom magic system, and a demo on the way.
                         `)
                     },
                     {
