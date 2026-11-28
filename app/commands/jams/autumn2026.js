@@ -79,7 +79,7 @@ export default function autumn2026(body)
                             Scissors Beats Rock (4th): https://kryspigames.itch.io/scissors-beats-rock
 
                             ## Overview
-                            For being the first jam hosted by Newhome Studios, this jam was pretty successful!
+                            <:iku_starstruck:1574459348946653225> For being the first jam hosted by Newhome Studios, this jam was pretty successful!
                             Many found the week break from UTDR projects to be enjoyable, and the results were pretty fun.
                             There were some problems though, like how the team for Scissors Beats Rock started their game very late, so couldn't make enough, and Abyss was too ambitious.
                         `)

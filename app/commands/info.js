@@ -42,7 +42,7 @@ export function info_action(body)
                             Bluesky: https://bsky.app/profile/newhomestudios.bsky.social
                             Twitter: https://x.com/NewhomeStudios/
 
-                            We are a collective of UTDR creators who are willing to assist each other with their ambitions.
+                            <:iku_wave:1574459353430229174> We are a collective of UTDR creators who are willing to assist each other with their ambitions.
                             Our Discord server provides resources on different skills, and strives to harbour a friendly community.
                             If you would like to join Newhome, whether to partner a project, be hired into staff or look for new projects, you can create a ticket on the server to have your request reviewed.
 

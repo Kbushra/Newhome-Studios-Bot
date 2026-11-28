@@ -23,7 +23,7 @@ export function open_hires_action(body)
                     content: trim_lines_start
                     (`
                         # Open Hiring
-                        Newhome is currently looking for people to join the **Social Media Team** and **Website Team**.
+                        <:iku_shock:1574459344215482448> Newhome is currently looking for people to join the **Social Media Team** and **Website Team**.
 
                         ## Social Media
                         Writer roles: Socials Post Writers, Video Scriptwriter, Video Planner

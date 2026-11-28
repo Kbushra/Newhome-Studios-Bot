@@ -17,7 +17,7 @@ export default async function nov2026(body)
         type: InteractionResponseType.ChannelMessageWithSource,
         data:
         {
-            content: "November 2026 report attached:",
+            content: "<:iku_thumbs_up:1574459351240806430> November 2026 report attached:",
             attachments:
             [{
                 id: 0,
