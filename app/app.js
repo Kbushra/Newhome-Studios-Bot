@@ -78,6 +78,6 @@ app.post("/interactions", verifyKeyMiddleware(process.env.PUBLIC_KEY), async (re
 
 const public_path = path.join(process.cwd(), "public");
 app.use(express.static(public_path));
-app.use((req, res) => { res.sendStatus(404); })
+app.use((req, res) => { res.sendFile(path.join(public_path, "404.html")); })
 
 export default app;
