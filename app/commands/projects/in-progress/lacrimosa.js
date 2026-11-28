@@ -31,7 +31,7 @@ export default function lacrimosa(body)
                             Server: <https://discord.gg/GmCjyJhWW9>
 
                             A DUSTTALE take, featuring a completely altered plotline and visual storytelling style.
-                            It comes with completely refurbished UI, custom magic system, and a demo on the way.
+                            It comes with completely refurbished UI, a custom magic system, and a demo on the way.
                         `)
                     },
                     {
