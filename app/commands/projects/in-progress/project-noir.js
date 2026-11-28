@@ -30,7 +30,7 @@ export default function project_noir(body)
                             Twitter: <https://x.com/Hectordudeman>
 
                             A completely original animation made as a fangame for Undertale & Nier, using Mortis Ghost's OFF as an inspiration for art.
-                            You play as a Lost Soul navigating a mirror dimension.
+                            You play as a vessel navigating a parallel world.
                         `)
                     },
                     {

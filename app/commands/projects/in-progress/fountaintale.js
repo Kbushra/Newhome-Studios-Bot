@@ -29,7 +29,7 @@ export default function fountaintale(body)
                             ## IN PROGRESS
                             Socials are outdated, will be posted later.
 
-                            An Undertale sequel that incorporates Deltarune styled gameplay into it's unique worlds with new characters!
+                            An Undertale sequel that incorporates Deltarune styled gameplay into its unique worlds with new characters!
                         `)
                     },
                     {

@@ -31,16 +31,16 @@ export default function poltergeist(body)
                             Youtube: <https://www.youtube.com/channel/UCViRhwuISA-4YjZOYtG7H7w>
                             Discord: <https://discord.gg/szu32rQku>
 
-                            A soundtrack following an entirely unique AU where humans found otherworldly spirits underground after being locked away by monsterkind.
-                            A transformation to the world occured...
+                            A Storyswap soundtrack following a world where humanity lost the war.
+                            To escape the underground, humanity dug deep into the earth, discovering a world of otherworldly spirits... forever changing the earth.
                         `)
                     },
                     {
                         type: ComponentType.MediaGallery,
                         items:
                         [
-                            { media: { url: `${url}/chara.jpg` }, description: "Chara battle art" },
-                            { media: { url: `${url}/sans.gif` }, description: "Sans battle art" }
+                            { media: { url: `${url}/poster.png` }, description: "Poster art" },
+                            { media: { url: `${url}/chara.jpg` }, description: "Chara battle art" }
                         ]
                     }
                 ]

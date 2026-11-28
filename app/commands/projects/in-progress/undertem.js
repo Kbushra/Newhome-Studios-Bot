@@ -35,6 +35,9 @@ export default function undertem(body)
                             An AU that takes place when Frisk fell down 100 years later than they should have.
                             The Temmies revolted against the rest of monsterkind and set up a dictatorship.
                             Produced by **Mediaocre Games**.
+
+                            Funddertem is a clicker game which is part of Undertem's yearly April fools games.
+                            It involves funding college for Temmies, and features characters from other NHS projects.
                         `)
                     },
                     {
