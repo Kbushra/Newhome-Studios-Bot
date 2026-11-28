@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function lacrimosa(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/lacrimosa";
-    const promo_media =
-    {
-        media: { url: `${url}/promo.png` },
-        description: "Promo art"
-    };
-    const attack_media =
-    {
-        media: { url: `${url}/attack.gif` },
-        description: "Sans attack animation"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -40,12 +30,17 @@ export default function lacrimosa(body)
                             Soundcloud: <https://soundcloud.com/your_funeral>
                             Server: <https://discord.gg/GmCjyJhWW9>
 
-                            A new Dusttale take, with amazing art and battle ui, as well as a TP mechanic.
+                            Lacrimosa is a DUSTTALE take, featuring a completely altered plotline and visual storytelling style.
+                            With completely refurbished UI, custom magic system, and a demo on the way
                         `)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [promo_media, attack_media]
+                        items:
+                        [
+                            { media: { url: `${url}/camera.png` }, description: "Snowdin camera" },
+                            { media: { url: `${url}/attack.gif` }, description: "Sans attack animation" }
+                        ]
                     }
                 ]
             }]

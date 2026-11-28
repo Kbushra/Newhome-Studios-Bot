@@ -9,11 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function ut_purple(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/ut-purple";
-    const ost_media =
-    {
-        media: { url: `${url}/ost.png` },
-        description: "Genocide OST art"
-    }
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -38,7 +33,7 @@ export default function ut_purple(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [ost_media]
+                        items: [{ media: { url: `${url}/ost.png` }, description: "Genocide OST art" }]
                     }
                 ]
             }]

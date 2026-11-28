@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function floweytale(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/floweytale";
-    const promo_media =
-    {
-        media: { url: `${url}/promo.webp` },
-        description: "Newsletter promo art"
-    };
-    const poster_media =
-    {
-        media: { url: `${url}/poster.webp` },
-        description: "Poster art"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -49,7 +39,11 @@ export default function floweytale(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [promo_media, poster_media]
+                        items:
+                        [
+                            { media: { url: `${url}/promo.webp` }, description: "Newsletter promo art" },
+                            { media: { url: `${url}/poster.webp` }, description: "Poster art" }
+                        ]
                     }
                 ]
             }]

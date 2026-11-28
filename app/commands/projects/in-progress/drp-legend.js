@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function drp_legend(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/drp-legend";
-    const flowery_media =
-    {
-        media: { url: `${url}/flowery.webp` },
-        description: "Flowery!"
-    };
-    const shadowguy_media =
-    {
-        media: { url: `${url}/shadowguy.webp` },
-        description: "Shadowguy quizzes itself..."
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -45,7 +35,11 @@ export default function drp_legend(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [flowery_media, shadowguy_media]
+                        items:
+                        [
+                            { media: { url: `${url}/castle.png` }, description: "Castle" },
+                            { media: { url: `${url}/dog.png` }, description: "Annoying dog" }
+                        ]
                     }
                 ]
             }]

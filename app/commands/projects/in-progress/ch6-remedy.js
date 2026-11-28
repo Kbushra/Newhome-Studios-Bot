@@ -9,11 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function ch6_remedy(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/ch6-remedy";
-    const rooms_media =
-    {
-        media: { url: `${url}/rooms.png` },
-        description: "Rooms concept art"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -41,7 +36,7 @@ export default function ch6_remedy(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [rooms_media]
+                        items: [{ media: { url: `${url}/rooms.png` }, description: "Rooms concept art" }]
                     }
                 ]
             }]

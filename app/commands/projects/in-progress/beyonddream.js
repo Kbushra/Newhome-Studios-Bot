@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function beyonddream(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/beyonddream";
-    const banner_media =
-    {
-        media: { url: `${url}/banner.png` },
-        description: "Banner art"
-    };
-    const cities_media =
-    {
-        media: { url: `${url}/cities.png` },
-        description: "Cities concept art"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -45,7 +35,11 @@ export default function beyonddream(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [banner_media, cities_media]
+                        items:
+                        [
+                            { media: { url: `${url}/banner.png` }, description: "Banner art" },
+                            { media: { url: `${url}/cities.png` }, description: "Cities concept art" }
+                        ]
                     }
                 ]
             }]

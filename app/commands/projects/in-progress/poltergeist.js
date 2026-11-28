@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function poltergeist(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/poltergeist";
-    const chara_media =
-    {
-        media: { url: `${url}/chara.jpg` },
-        description: "Chara battle art"
-    };
-    const sans_media =
-    {
-        media: { url: `${url}/sans.gif` },
-        description: "Sans battle art"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -47,7 +37,11 @@ export default function poltergeist(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [chara_media, sans_media]
+                        items:
+                        [
+                            { media: { url: `${url}/chara.jpg` }, description: "Chara battle art" },
+                            { media: { url: `${url}/sans.gif` }, description: "Sans battle art" }
+                        ]
                     }
                 ]
             }]

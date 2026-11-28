@@ -9,11 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function project_noir(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/project-noir";
-    const beast_media =
-    {
-        media: { url: `${url}/beast.png` },
-        description: "Beast art"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -40,7 +35,7 @@ export default function project_noir(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [beast_media]
+                        items: [{ media: { url: `${url}/beast.png` }, description: "Beast art" }]
                     }
                 ]
             }]

@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function ut_plus(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/moved-away/ut-plus";
-    const icon_media =
-    {
-        media: { url: `${url}/icon.png` },
-        description: "Icon"
-    };
-    const sans_media =
-    {
-        media: { url: `${url}/sans.webp` },
-        description: "Revamped sans art"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -48,7 +38,11 @@ export default function ut_plus(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [icon_media, sans_media]
+                        items:
+                        [
+                            { media: { url: `${url}/icon.png` }, description: "Icon" },
+                            { media: { url: `${url}/sans.webp` }, description: "Revamped sans art" }
+                        ]
                     }
                 ]
             }]

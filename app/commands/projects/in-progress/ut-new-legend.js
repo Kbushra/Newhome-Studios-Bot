@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function undertem(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/ut-new-legend";
-    const banner_media =
-    {
-        media: { url: `${url}/banner.png` },
-        description: "Banner art"
-    };
-    const toaster_media =
-    {
-        media: { url: `${url}/toaster.png` },
-        description: "Team Toaster"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -45,7 +35,11 @@ export default function undertem(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [banner_media, toaster_media]
+                        items:
+                        [
+                            { media: { url: `${url}/banner.png` }, description: "Banner art" },
+                            { media: { url: `${url}/toaster.png` }, description: "Team Toaster" }
+                        ]
                     }
                 ]
             }]

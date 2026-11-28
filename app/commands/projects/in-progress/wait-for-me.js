@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function wait_for_me(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/wait-for-me";
-    const day_media =
-    {
-        media: { url: `${url}/day.png` },
-        description: "Day character sheet"
-    };
-    const peep_media =
-    {
-        media: { url: `${url}/peep.png` },
-        description: "Peep promo art"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -47,7 +37,11 @@ export default function wait_for_me(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [day_media, peep_media]
+                        items:
+                        [
+                            { media: { url: `${url}/day.png` }, description: "Day character sheet" },
+                            { media: { url: `${url}/peep.png` }, description: "Peep promo art" }
+                        ]
                     }
                 ]
             }]

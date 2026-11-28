@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function rb_storyshift(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/rb-storyshift";
-    const snowdin_media =
-    {
-        media: { url: `${url}/snowdin.png` },
-        description: "Snowdin entrance"
-    };
-    const papyrus_media =
-    {
-        media: { url: `${url}/papyrus.png` },
-        description: "Papyrus promo art"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -47,7 +37,11 @@ export default function rb_storyshift(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [snowdin_media, papyrus_media]
+                        items:
+                        [
+                            { media: { url: `${url}/snowdin.png` }, description: "Snowdin entrance" },
+                            { media: { url: `${url}/papyrus.png` }, description: "Papyrus promo art" }
+                        ]
                     }
                 ]
             }]

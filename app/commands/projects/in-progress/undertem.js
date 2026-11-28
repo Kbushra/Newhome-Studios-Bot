@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function undertem(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/undertem";
-    const ruins_media =
-    {
-        media: { url: `${url}/ruins.png` },
-        description: "Ruins promo art"
-    };
-    const funddertem_media =
-    {
-        media: { url: `${url}/funddertem.png` },
-        description: "Funddertem promo art"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -49,7 +39,11 @@ export default function undertem(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [ruins_media, funddertem_media]
+                        items:
+                        [
+                            { media: { url: `${url}/ruins.png` }, description: "Ruins promo art" },
+                            { media: { url: `${url}/funddertem.png` }, description: "Funddertem promo art" }
+                        ]
                     }
                 ]
             }]

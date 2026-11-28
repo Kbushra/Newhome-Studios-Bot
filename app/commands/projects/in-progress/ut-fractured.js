@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function ut_fractured(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/ut-fractured";
-    const promo_media =
-    {
-        media: { url: `${url}/promo.webp` },
-        description: "Promo art"
-    };
-    const entrance_media =
-    {
-        media: { url: `${url}/entrance.mp4` },
-        description: "Entrance showcase"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -44,7 +34,11 @@ export default function ut_fractured(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [promo_media, entrance_media]
+                        items:
+                        [
+                            { media: { url: `${url}/promo.webp` }, description: "Promo art" },
+                            { media: { url: `${url}/entrance.mp4` }, description: "Entrance showcase" }
+                        ]
                     }
                 ]
             }]

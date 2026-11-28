@@ -9,11 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function ut_fighting_spirit(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/ut-fighting-spirit";
-    const promo_media =
-    {
-        media: { url: `${url}/promo.png` },
-        description: "Promo art"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -39,7 +34,7 @@ export default function ut_fighting_spirit(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [promo_media]
+                        items: [{ media: { url: `${url}/promo.png` }, description: "Promo art" }]
                     }
                 ]
             }]

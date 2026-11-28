@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function fountaintale(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/fountaintale";
-    const chars_media =
-    {
-        media: { url: `${url}/chars.png` },
-        description: "Character art"
-    };
-    const stella_media =
-    {
-        media: { url: `${url}/stella.png` },
-        description: "Stella art"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -44,7 +34,11 @@ export default function fountaintale(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [chars_media, stella_media]
+                        items:
+                        [
+                            { media: { url: `${url}/chars.png` }, description: "Character art" },
+                            { media: { url: `${url}/stella.png` }, description: "Stella art" }
+                        ]
                     }
                 ]
             }]

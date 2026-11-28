@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function dr_uzumaki(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/moved-away/dr-uzumaki";
-    const banner_media =
-    {
-        media: { url: `${url}/banner.webp` },
-        description: "Banner art"
-    };
-    const tessa_media =
-    {
-        media: { url: `${url}/tessa.png` },
-        description: "Chapter 3 Tessa round"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -47,7 +37,11 @@ export default function dr_uzumaki(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [banner_media, tessa_media]
+                        items:
+                        [
+                            { media: { url: `${url}/banner.webp` }, description: "Banner art" },
+                            { media: { url: `${url}/tessa.png` }, description: "Chapter 3 Tessa round" }
+                        ]
                     }
                 ]
             }]

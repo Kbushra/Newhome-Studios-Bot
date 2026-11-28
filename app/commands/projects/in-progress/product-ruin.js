@@ -28,8 +28,8 @@ export default function product_ruin(body)
                         ## IN PROGRESS
                         There are no socials.
 
-                        An AU where Alphys is instated as Queen of the Underground after Flowey absorbed Asgore's soul.
-                        It led to a civil war occuring between the Royal Guards and the robotic police force.
+                        An AU where a civil war between the disbanded Royal Guard and robots is occurring.
+                        Will you be able to help the monsters of the Underground or save yourself?
                     `)
                 }]
             }]

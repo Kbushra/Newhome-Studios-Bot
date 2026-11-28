@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function dusttale(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/dusttale";
-    const banner_media =
-    {
-        media: { url: `${url}/banner.webp` },
-        description: "Banner art"
-    };
-    const promo_media =
-    {
-        media: { url: `${url}/promo.webp` },
-        description: "Promo art"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -47,7 +37,11 @@ export default function dusttale(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [banner_media, promo_media]
+                        items:
+                        [
+                            { media: { url: `${url}/banner.webp` }, description: "Banner art" },
+                            { media: { url: `${url}/promo.webp` }, description: "Promo art" }
+                        ]
                     }
                 ]
             }]

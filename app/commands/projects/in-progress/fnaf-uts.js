@@ -9,16 +9,6 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function fnaf_uts(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/fnaf-uts";
-    const banner_media =
-    {
-        media: { url: `${url}/banner.webp` },
-        description: "Banner art"
-    };
-    const concept_media =
-    {
-        media: { url: `${url}/concept.png` },
-        description: "Animatronic concept art"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -47,7 +37,11 @@ export default function fnaf_uts(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [banner_media, concept_media]
+                        items:
+                        [
+                            { media: { url: `${url}/banner.webp` }, description: "Banner art" },
+                            { media: { url: `${url}/concept.png` }, description: "Animatronic concept art" }
+                        ]
                     }
                 ]
             }]

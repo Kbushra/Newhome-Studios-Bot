@@ -20,17 +20,28 @@ export default function ut_alternate(body)
                 type: ComponentType.Container,
                 accent_color: 0xFFFFFF,
                 components:
-                [{
-                    type: ComponentType.TextDisplay,
-                    content: trim_lines_start
-                    (`
-                        # Undertale Alternate
-                        ## COMPLETE
-                        Soundcloud: <https://soundcloud.com/ut-alt-1>, <https://soundcloud.com/ut-alt-2>
+                [
+                    {
+                        type: ComponentType.TextDisplay,
+                        content: trim_lines_start
+                        (`
+                            # Undertale Alternate
+                            ## COMPLETE
+                            Soundcloud: <https://soundcloud.com/ut-alt-1>, <https://soundcloud.com/ut-alt-2>
 
-                        An alternate soundtrack to Undertale's.
-                    `)
-                }]
+                            An alternate soundtrack to Undertale's.
+                            Planned to come with a mod changing the soundtracks in-game.
+                        `)
+                    },
+                    {
+                        type: ComponentType.MediaGallery,
+                        items:
+                        [
+                            { media: { url: `${url}/megalovania.jpg` }, description: "Cover for Megalovania" },
+                            { media: { url: `${url}/omega-flowey.jpg` }, description: "Cover for A Flower's Final" }
+                        ]
+                    }
+                ]
             }]
         }
     };
