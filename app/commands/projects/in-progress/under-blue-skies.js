@@ -31,7 +31,7 @@ export default function under_blue_skies(body)
                             Bluesky: <https://bsky.app/profile/under-blue-skies.bsky.social>
 
                             A patience soul take with only one route. Can you prove yourself patient when life demands it most?
-                            Featuring a more character oriented story, with voice acted graphic novel scenes inspired by games Danganronpa and DDLC.
+                            Featuring a more character oriented story, with voice acted graphic novel scenes inspired by games like Danganronpa and DDLC.
                         `)
                     },
                     {
