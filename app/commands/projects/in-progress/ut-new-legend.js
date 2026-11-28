@@ -40,6 +40,7 @@ export default function undertem(body)
                             Gamejolt: <https://gamejolt.com/games/NEWLEGEND/922944>
 
                             Follows the story of a new fallen child, as they meet different monsters (some you may recognise from Deltarune) and explore new areas!
+                            Produced by **Team Toaster**.
                         `)
                     },
                     {

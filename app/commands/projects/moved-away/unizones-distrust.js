@@ -30,11 +30,11 @@ export default function unizones_distrust(body)
                         type: ComponentType.TextDisplay,
                         content: trim_lines_start
                         (`
-                            # Unizone's Distrust
+                            # Unizone's Underswap: Distrust
                             ## MOVED AWAY
                             Gamejolt: <https://gamejolt.com/games/UnizoneDistrust/374823>
 
-                            An underswap take featuring Distrust Papyrus.
+                            An underswap take featuring Disbelief Papyrus.
                         `)
                     },
                     {

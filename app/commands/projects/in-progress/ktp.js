@@ -9,6 +9,11 @@ import trim_lines_start from "../../../trim-line-start.js";
 export default function key_to_patience(body)
 {
     const url = "https://newhome-studios-bot.vercel.app/assets/projects/in-progress/ktp";
+    const promo_media =
+    {
+        media: { url: `${url}/promo.webp` },
+        description: "Promo art"
+    };
     const entrance_media =
     {
         media: { url: `${url}/entrance.png` },
@@ -40,7 +45,7 @@ export default function key_to_patience(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [entrance_media]
+                        items: [promo_media, entrance_media]
                     }
                 ]
             }]
