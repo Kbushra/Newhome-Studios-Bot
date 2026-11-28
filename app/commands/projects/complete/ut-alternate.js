@@ -29,7 +29,7 @@ export default function ut_alternate(body)
                             ## COMPLETE
                             Soundcloud: <https://soundcloud.com/ut-alt-1>, <https://soundcloud.com/ut-alt-2>
 
-                            An alternate soundtrack to Undertale's.
+                            An alternate take on Undertale's soundtrack.
                             Planned to come with a mod changing the soundtracks in-game.
                         `)
                     },
