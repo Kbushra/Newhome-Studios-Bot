@@ -34,7 +34,11 @@ export default function ut_fighting_spirit(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [{ media: { url: `${url}/promo.png` }, description: "Promo art" }]
+                        items:
+                        [
+                            { media: { url: `${url}/promo1.png` }, description: "Promo art 1" },
+                            { media: { url: `${url}/promo2.png` }, description: "Promo art 2" }
+                        ]
                     }
                 ]
             }]
