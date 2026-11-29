@@ -30,7 +30,10 @@ export default function beyonddream(body)
                             Gamejolt: <https://gamejolt.com/games/underswap/1021387>
                             Soundcloud: <https://soundcloud.com/beyonddream>
                             
-                            An AU where monsterkind banished humanity underground, and you must try and free humans.
+                            A swap AU where monsters banished humanity deep below the earth.
+                            You play as a failed experiment with a new will of their own who went in a quest to save and free the humans before their last breath.
+                            Explore a new world that is the surface while following a strange individual and companion named the Nomad.
+                            Will you help them to move on or will you erase them and doom this world?
                         `)
                     },
                     {

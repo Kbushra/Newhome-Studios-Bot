@@ -34,3 +34,7 @@ try
     else { console.log("Commands added successfully!"); }
 }
 catch (err) { console.error(err); }
+
+const get_url = `https://discord.com/api/v10/applications/${process.env.APP_ID}/commands`;
+const get_res = await fetch(get_url, { headers: { "Authorization": `Bot ${process.env.DISCORD_TOKEN}` }, method: "GET" });
+console.log(await get_res.json());

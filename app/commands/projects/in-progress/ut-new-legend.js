@@ -38,7 +38,7 @@ export default function undertem(body)
                         items:
                         [
                             { media: { url: `${url}/banner.png` }, description: "Banner art" },
-                            { media: { url: `${url}/toaster.png` }, description: "Team Toaster" }
+                            { media: { url: `${url}/snowdin.png` }, description: "Snowdin entrance" }
                         ]
                     }
                 ]
