@@ -68,7 +68,7 @@ export default async function dec2026(body)
         }
     }));
     
-    const path = "public/assets/reports/nov2026";
+    const path = "public/assets/reports/dec2026";
     form_add_file(data, 0, path, "report.md");
     form_add_file(data, 1, path, "beyonddream.webp");
     form_add_file(data, 2, path, "floweytale.webp");
