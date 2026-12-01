@@ -10,7 +10,8 @@ import nov2026 from "./reports/nov2026.js";
 
 const REPORTS =
 {
-    NOV2026: "nov2026"
+    NOV2026: "nov2026",
+    DEC2026: "dec2026"
 };
 
 export async function report_action(body)
@@ -18,6 +19,7 @@ export async function report_action(body)
     switch (body.data.options[0].value)
     {
         case REPORTS.NOV2026: return await nov2026(body);
+        case REPORTS.DEC2026: return await dec2026(body);
     }
 
     return {
@@ -44,6 +46,10 @@ export const report_command =
             {
                 name: "November 2026",
                 value: REPORTS.NOV2026
+            },
+            {
+                name: "December 2026",
+                value: REPORTS.DEC2026
             }
         ]
     }]
