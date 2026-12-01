@@ -34,7 +34,7 @@ A few particular recent songs seem especially interesting, such as [Ashbloom](ht
 
 ## UT Fractured  
 A new [devlog](https://gamejolt.com/p/undertale-fractured-november-2026-devlog-piece-by-fellowhuman-rnmrkkec) was released this month, with some notable teasers seen [here](https://drive.google.com/drive/folders/1Z_okPq6L6TyPEjDRXF6qNqPvS7OFhrc3?usp=sharing). In it, two new characters were introduced: Shaz and Ansia.  
-Excitingly, a release date of 2027 for the demo was also announced! It must be said that the demo is a short **prologue** of the game, however, rather than the start of the game itself.  
+Excitingly, a release date of 2027 for the demo was announced! It must be said that the demo is a short **prologue** of the game, however, rather than the start of the game itself.  
 The team has also gained 4 new people working as spriters and artists.  
 
 ## UT Key to Patience  
@@ -49,7 +49,8 @@ Look out for a post though!
 
 ## Undertem  
 Development still mainly consists of just writing, though 2 new artists joined this month!  
-The art for the new title and icon is *basically* finished, and a [new banner](https://drive.google.com/drive/folders/1X78_YvrAif4NcV_YQtzxmcQZ9iDUiVbm?usp=sharing) has just been finished!  
+The art for the new title and icon is *basically* complete, and a [new banner](https://drive.google.com/drive/folders/1X78_YvrAif4NcV_YQtzxmcQZ9iDUiVbm?usp=sharing) has just been finished!  
+You may see some new characters, and that's from what we've written so far! The leftmost duo is Phyllament carrying Humo, who both work in the resistance, and the monster to the left of Temmie has suffered a terrible fate...  
 
 ## Dusttale  
 The Napstablook fight is being worked on, and Papyrus sprites are done alongside his battle being coded in. No teasers to show, however.  

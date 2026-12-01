@@ -41,26 +41,31 @@ export default async function dec2026(body)
                 },
                 {
                     id: 4,
+                    filename: "poltergeist.jpg",
+                    description: "Poltergeist's Ashbloom"
+                },
+                {
+                    id: 5,
                     filename: "rb-storyshift.png",
                     description: "RB! Storyshift and a sneaky fox"
                 },
                 {
-                    id: 5,
+                    id: 6,
                     filename: "under-blue-skies.mp4",
                     description: "Under Blue Skies' dialogue test"
                 },
                 {
-                    id: 6,
+                    id: 7,
                     filename: "undertem.png",
                     description: "Undertem's banner"
                 },
                 {
-                    id: 7,
+                    id: 8,
                     filename: "ut-fractured.webp",
                     description: "UT Fractured's devlog art"
                 },
                 {
-                    id: 8,
+                    id: 9,
                     filename: "ut-new-legend.png",
                     description: "UT New Legend's new entrance"
                 }
@@ -73,11 +78,12 @@ export default async function dec2026(body)
     form_add_file(data, 1, path, "beyonddream.webp");
     form_add_file(data, 2, path, "floweytale.webp");
     form_add_file(data, 3, path, "lacrimosa.png");
-    form_add_file(data, 4, path, "rb-storyshift.png");
-    form_add_file(data, 5, path, "under-blue-skies.mp4");
-    form_add_file(data, 6, path, "undertem.png");
-    form_add_file(data, 7, path, "ut-fractured.webp");
-    form_add_file(data, 8, path, "ut-new-legend.webp");
+    form_add_file(data, 4, path, "poltergeist.jpg");
+    form_add_file(data, 5, path, "rb-storyshift.png");
+    form_add_file(data, 6, path, "under-blue-skies.mp4");
+    form_add_file(data, 7, path, "undertem.png");
+    form_add_file(data, 8, path, "ut-fractured.webp");
+    form_add_file(data, 9, path, "ut-new-legend.webp");
 
     await fetch(`https://discord.com/api/v10/interactions/${body.id}/${body.token}/callback`, { method: "POST", body: data });
     return {};
