@@ -50,7 +50,7 @@ Look out for a post though!
 ## Undertem  
 Development still mainly consists of just writing, though 2 new artists joined this month!  
 The art for the new title and icon is *basically* complete, and a [new banner](https://drive.google.com/drive/folders/1X78_YvrAif4NcV_YQtzxmcQZ9iDUiVbm?usp=sharing) has just been finished!  
-You may see some new characters, and that's from what we've written so far! The leftmost duo is Phyllament carrying Humo, who both work in the resistance, and the monster to the left of Temmie has suffered a terrible fate...  
+You may see some new characters, and that's from what they've written so far! The leftmost duo is Phyllament carrying Humo, who both work in the resistance, and the monster to the left of Temmie has suffered a terrible fate...  
 
 ## Dusttale  
 The Napstablook fight is being worked on, and Papyrus sprites are done alongside his battle being coded in. No teasers to show, however.  
