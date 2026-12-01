@@ -7,6 +7,7 @@ import
 } from "discord-api-types/v10";
 
 import nov2026 from "./reports/nov2026.js";
+import dec2026 from "./reports/dec2026.js";
 
 const REPORTS =
 {
