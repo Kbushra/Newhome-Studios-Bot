@@ -38,7 +38,7 @@ import ut_new_legend from "./projects/in-progress/ut-new-legend.js";
 import ut_purple from "./projects/in-progress/ut-purple.js";
 import wait_for_me from "./projects/in-progress/wait-for-me.js";
 
-import trim_lines_start from "../trim-line-start.js";
+import { trim_lines_start } from "../utils.js";
 
 const PROJECTS =
 {
