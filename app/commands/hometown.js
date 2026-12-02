@@ -29,7 +29,6 @@ export function hometown_action(body)
                         (`
                             # Introducing: Hometown!
                             Iku is looking for some of YOUR projects to be featured in our new series! She'll be very excited to find you there...
-
                             # What IS Hometown?
                             To further improve how we help projects, we are starting up a new series similar to Underevent, but centred around YOU instead.
                             Iku will be showcasing some of your projects in her unique home, and make sure to provide you with the publicity you deserve!
