@@ -8,9 +8,10 @@ import { open_hires_command } from "./commands/open-hires.js";
 import { open_roles_command } from "./commands/open-roles.js";
 import { faq_command } from "./commands/faq.js";
 import { report_command } from "./commands/report.js";
+import { hometown_command } from "./commands/hometown.js";
 
 const url = `https://discord.com/api/v10/applications/${process.env.APP_ID}/commands`;
-const commands = [info_command, faq_command, project_command, jam_command, report_command, open_hires_command, open_roles_command];
+const commands = [info_command, hometown_command, faq_command, project_command, jam_command, report_command, open_hires_command, open_roles_command];
 
 try
 {

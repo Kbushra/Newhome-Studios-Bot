@@ -11,17 +11,6 @@ import { trim_lines_start } from "../utils.js";
 export function info_action(body)
 {
     const image_url = "https://newhome-studios-bot.vercel.app/assets";
-    const wave_media =
-    {
-        media:
-        {
-            url: `${image_url}/wave.png`,
-            width: 320,
-            height: 320,
-            content_type: "image/png",
-        },
-        description: "Iku Wave"
-    };
 
     return {
         type: InteractionResponseType.ChannelMessageWithSource,
@@ -53,7 +42,7 @@ export function info_action(body)
                     },
                     {
                         type: ComponentType.MediaGallery,
-                        items: [wave_media]
+                        items: [{ media: { url: `${image_url}/wave.png` }, description: "Iku Wave" }]
                     }
                 ]
             }]
