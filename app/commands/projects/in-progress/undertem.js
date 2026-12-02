@@ -44,7 +44,7 @@ export default function undertem(body)
                         type: ComponentType.MediaGallery,
                         items:
                         [
-                            { media: { url: `${url}/ruins.png` }, description: "Ruins promo art" },
+                            { media: { url: `${url}/banner.png` }, description: "Banner art" },
                             { media: { url: `${url}/funddertem.png` }, description: "Funddertem promo art" }
                         ]
                     }
