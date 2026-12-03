@@ -20,7 +20,7 @@ The website is almost ready to share again, but no other news.
 ## Deltarune RP: The Legend  
 No recent news.  
 
-## UT The Legend  
+## UT New Legend  
 After a short break, the team will continue with the project. The demo is halfway done, and something could come in early 2027!  
 For now, [a small teaser](https://drive.google.com/drive/folders/1dVdkqhBa7G5MHUYHk_LyzW7_lNZy35UI?usp=drive_link).  
 
