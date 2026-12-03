@@ -31,6 +31,10 @@ export default function floweytale(body)
                             Server: <https://discord.gg/rQsSjFRs2U>
                             Website: <https://floweytale.org>
                             Youtube: <https://www.youtube.com/@Floweytale-project>
+                            Twitter: <https://x.com/floweytalegame>
+                            Bluesky: <https://bsky.app/profile/floweytaleproject.bsky.social>
+                            Reddit: <https://www.reddit.com/user/Floweytaleproject/>
+                            Tumblr: <https://www.tumblr.com/floweytaleproject>
 
                             An Undertale prequel following Flowey's life in every timeline, with the demo featuring Flowey's first timeline.
                             Takes a spin on the RPG elements of Undertale, making the game much more open-world with a branching narrative.

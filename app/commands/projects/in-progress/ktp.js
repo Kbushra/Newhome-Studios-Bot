@@ -29,6 +29,7 @@ export default function key_to_patience(body)
                             ## IN PROGRESS
                             Gamejolt: <https://gamejolt.com/games/UT_ktp/1049095>
                             Twitter: <https://x.com/UT_KTP>
+                            Instagram: <https://www.instagram.com/ut_ktp?gwpx=bDA1NnZ2amp4MGZp>
                             
                             A patience soul take following Evelyn through new areas in the distant past of the Underground.
                         `)
