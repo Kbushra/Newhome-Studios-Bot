@@ -243,7 +243,7 @@ export function project_action(body)
 export const project_command = 
 {
     name: "project",
-    description: "View project commands.",
+    description: "List project titles, or specific project info.",
     integration_types: [ApplicationIntegrationType.UserInstall, ApplicationIntegrationType.GuildInstall],
     contexts: [InteractionContextType.BotDM, InteractionContextType.Guild, InteractionContextType.PrivateChannel],
     options:
